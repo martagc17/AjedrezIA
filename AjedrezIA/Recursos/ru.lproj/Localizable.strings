@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "Последний ход";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "Какой здесь план?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "У вас удобная позиция: фигуры развиты, а слон c4 нацелен на **f7** — слабый пункт чёрных. Естественный план — рокировать (O-O), сыграть d3, чтобы поддержать центр, и перевести ладью на e1. Осторожно: если сыграть Ng5 слишком рано, чёрные ответят d5 и атака сойдёт на нет.";

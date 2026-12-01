@@ -17,6 +17,10 @@ struct AjedrezIAApp: App {
         WindowGroup {
             RaizView()
                 .task {
+                    #if os(macOS)
+                    // `-capturaMac nombre.png`: guarda la ventana (1440×900 pt) y cierra (capturas de la tienda).
+                    if let nombre = UserDefaults.standard.string(forKey: "capturaMac") { CapturaMac.programar(nombre) }
+                    #endif
                     NSUbiquitousKeyValueStore.default.synchronize()
                     // `-sinGameCenter YES` al lanzar evita la pantalla de Game Center (pruebas en el simulador).
                     if !UserDefaults.standard.bool(forKey: "sinGameCenter") { GameCenter.compartido.autenticar() }
@@ -124,3 +128,25 @@ struct AprenderView: View {
         .padding(.vertical, 4)
     }
 }
+
+#if os(macOS)
+/// Captura de la propia ventana sin permiso de grabación de pantalla (para las capturas de la App Store).
+@MainActor enum CapturaMac {
+    static func programar(_ nombre: String) {
+        let espera = UserDefaults.standard.double(forKey: "capturaEspera")
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(2))
+            guard let w = NSApp.windows.first(where: { $0.isVisible && $0.contentView != nil }) else { return }
+            let pantalla = w.screen?.visibleFrame ?? .zero
+            w.setFrame(NSRect(x: pantalla.minX, y: pantalla.maxY - 900, width: 1440, height: 900), display: true)
+            try? await Task.sleep(for: .seconds(espera > 0 ? espera : 10))
+            guard let vista = w.contentView?.superview ?? w.contentView,
+                  let rep = vista.bitmapImageRepForCachingDisplay(in: vista.bounds) else { return }
+            vista.cacheDisplay(in: vista.bounds, to: rep)
+            let url = nombre.hasPrefix("/") ? URL(fileURLWithPath: nombre) : FileManager.default.temporaryDirectory.appendingPathComponent(nombre)
+            try? rep.representation(using: .png, properties: [:])?.write(to: url)
+            NSApp.terminate(nil)
+        }
+    }
+}
+#endif

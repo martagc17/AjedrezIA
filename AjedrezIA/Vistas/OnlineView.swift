@@ -165,7 +165,7 @@ final class ModeloOnline {
         var t = d.partida.tablero()
         guard t.turno == miColor, t.jugar(uci) != nil else { return }
         d.partida.jugadas.append(uci)
-        if d.partida.negras == "Negras" || d.partida.negras == String(localized: "Buscando rival…") || d.partida.negras == "Buscando rival…" { d.partida.negras = gc.nombreRival(match) }
+        if d.partida.negras == "Negras" || d.partida.negras == String(localized: "Negras") || d.partida.negras == String(localized: "Buscando rival…") || d.partida.negras == "Buscando rival…" { d.partida.negras = gc.nombreRival(match) }
         let rivalLasPropuso = d.tablasPropuestasPor.map { $0 != gc.miID } ?? false
         d.tablasRechazadas = (rechaceTablas || rivalLasPropuso) ? true : nil
         rechaceTablas = false

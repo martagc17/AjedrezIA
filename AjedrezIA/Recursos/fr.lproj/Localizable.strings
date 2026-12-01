@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "Dernier coup";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "Quel est le plan ici ?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "Votre position est confortable : vos pièces sont développées et le fou de c4 vise **f7**, le point faible des Noirs. Le plan naturel est de roquer (O-O), jouer d3 pour soutenir le centre et amener la tour en e1. Attention : si vous jouez Ng5 trop tôt, les Noirs répondent d5 et l'attaque tombe à plat.";

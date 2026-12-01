@@ -57,8 +57,8 @@ extension PartidaICloud {
         id = r.recordID.recordName
         blancas = b
         negras = n
-        nombreBlancas = r["nombreBlancas"] as? String ?? "Blancas"
-        nombreNegras = r["nombreNegras"] as? String ?? "Negras"
+        nombreBlancas = r["nombreBlancas"] as? String ?? String(localized: "Blancas")
+        nombreNegras = r["nombreNegras"] as? String ?? String(localized: "Negras")
         jugadas = (r["jugadas"] as? String ?? "").split(separator: " ").map(String.init)
         estado = Estado(rawValue: r["estado"] as? String ?? "") ?? .jugando
         resultado = r["resultado"] as? String

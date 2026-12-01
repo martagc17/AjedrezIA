@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "最後一步";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "這裡的計畫是什麼？";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "你的局面很舒服：子力都已出動，c4 的象瞄準黑方的弱點 **f7**。自然的計畫是王車易位（O-O）、走 d3 支撐中心，再把車調到 e1。注意：如果太早走 Ng5，黑方回應 d5，攻勢就會落空。";

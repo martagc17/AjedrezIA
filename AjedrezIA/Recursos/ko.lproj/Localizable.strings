@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "마지막 수";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "여기서 계획은 뭔가요?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "편안한 포지션입니다. 기물이 전개되었고 c4의 비숍이 흑의 약점인 **f7**을 노리고 있습니다. 자연스러운 계획은 캐슬링(O-O)을 하고, d3로 중앙을 받치고, 룩을 e1로 옮기는 것입니다. 주의: Ng5를 너무 일찍 두면 흑이 d5로 응수해 공격이 흐지부지됩니다.";

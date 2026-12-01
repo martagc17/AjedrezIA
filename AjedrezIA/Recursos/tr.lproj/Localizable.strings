@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "Son hamle";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "Buradaki plan ne?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "Rahat bir konumdasın: taşların gelişmiş ve c4'teki fil siyahın zayıf noktası **f7**'yi hedefliyor. Doğal plan rok yapmak (O-O), merkezi desteklemek için d3 oynamak ve kaleyi e1'e getirmek. Dikkat: Ng5'i çok erken oynarsan siyah d5 ile karşılık verir ve saldırı boşa çıkar.";

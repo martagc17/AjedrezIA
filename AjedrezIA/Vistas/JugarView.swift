@@ -246,9 +246,9 @@ struct JugarView: View {
                         modelo.moverAlumno(m)
                     }
                     if UserDefaults.standard.bool(forKey: "mensajePrueba") {
-                        modelo.profesor.mensajes.append(MensajeIA(rol: .usuario, texto: Notacion.mostrar("¿Cuál es el plan aquí?")))
+                        modelo.profesor.mensajes.append(MensajeIA(rol: .usuario, texto: String(localized: "¿Cuál es el plan aquí?")))
                         try? await Task.sleep(for: .seconds(1))
-                        modelo.profesor.mensajes.append(MensajeIA(rol: .asistente, texto: Notacion.mostrar("Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada.")))
+                        modelo.profesor.mensajes.append(MensajeIA(rol: .asistente, texto: Notacion.jugadasEnTexto(String(localized: "Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada."))))
                     }
                 }
             }

@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "النقلة الأخيرة";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "ما الخطة هنا؟";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "وضعك مريح: قطعك مطوَّرة والفيل في c4 يصوّب نحو **f7**، نقطة ضعف الأسود. الخطة الطبيعية هي التبييت (O-O) ولعب d3 لدعم المركز ونقل الرخ إلى e1. انتبه: إذا لعبت Ng5 مبكرًا جدًا يرد الأسود بـ d5 ويتبدد الهجوم.";

@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "Last move";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "What's the plan here?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "You have a comfortable position: your pieces are developed and the bishop on c4 is aiming at **f7**, Black's weak point. The natural plan is to castle (O-O), play d3 to support the centre and bring the rook to e1. Careful: if you play Ng5 too early, Black answers d5 and the attack fizzles out.";

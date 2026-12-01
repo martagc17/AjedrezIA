@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "最後の手";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "ここでのプランは？";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "楽な局面です。駒は展開済みで、c4のビショップが黒の弱点である**f7**を狙っています。自然なプランはキャスリング（O-O）、d3で中央を支え、ルークをe1に回すことです。注意：Ng5を早く指しすぎると、黒はd5と返して攻撃は空振りに終わります。";

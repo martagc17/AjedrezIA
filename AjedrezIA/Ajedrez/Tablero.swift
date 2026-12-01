@@ -394,8 +394,8 @@ extension Piece.Color {
 struct Partida: Codable, Equatable {
     var fenInicial: String = fenEstandar
     var jugadas: [String] = []
-    var blancas: String = "Blancas"
-    var negras: String = "Negras"
+    var blancas: String = String(localized: "Blancas")
+    var negras: String = String(localized: "Negras")
     var resultadoForzado: String?    // abandono, tiempo o tablas acordadas
     var fecha: Date = .now
 

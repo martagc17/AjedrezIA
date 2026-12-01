@@ -490,3 +490,6 @@
 "×%lld" = "×%lld";
 "Última jugada" = "आख़िरी चाल";
 "…" = "…";
+
+"¿Cuál es el plan aquí?" = "यहाँ योजना क्या है?";
+"Tienes una posición cómoda: tus piezas están desarrolladas y el alfil de c4 apunta a **f7**, el punto débil de las negras. El plan natural es enrocar (O-O), jugar d3 para sostener el centro y llevar la torre a e1. Ojo: si juegas Ng5 demasiado pronto, las negras responden d5 y el ataque se queda en nada." = "आपकी स्थिति आरामदायक है: आपके मोहरे विकसित हैं और c4 का ऊँट काले के कमज़ोर बिंदु **f7** पर निशाना साधे है। स्वाभाविक योजना है कैसलिंग (O-O), केंद्र को सहारा देने के लिए d3 और हाथी को e1 पर लाना। सावधान: अगर आप Ng5 बहुत जल्दी खेलते हैं, तो काला d5 से जवाब देता है और हमला बेकार हो जाता है।";
