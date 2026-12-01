@@ -1,0 +1,2 @@
+/* Texto de los avisos de las partidas por iCloud: lo escribe el otro dispositivo en el campo «aviso». */
+"AVISO_ICLOUD" = "%@";

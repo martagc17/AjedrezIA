@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "L'échiquier et les pièces",
+  "resumen": "Cases, colonnes, rangées et position initiale",
+  "intro": "Les échecs se jouent sur un échiquier de **64 cases**, claires et foncées. Les colonnes sont désignées par des lettres (de **a** à **h**) et les rangées par des chiffres (de **1** à **8**). Ainsi, chaque case a un nom : **e4**, **d5**, **a1**…\n\nChaque joueur commence avec 16 pièces : 8 pions, 2 tours, 2 cavaliers, 2 fous, une dame et un roi. Le but est de faire **échec et mat** au roi adverse.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Voici la position initiale. La case du coin inférieur droit (h1) est toujours **claire**. La dame commence sur la case de sa couleur : la dame blanche en d1 (claire) et la noire en d8 (foncée).",
+    "explicacion": "Retenez : « la dame sur sa couleur ». Les Blancs jouent toujours en premier."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Les Blancs commencent. Avancez le pion du roi de deux cases : de **e2** à **e4**.",
+    "explicacion": "Très bien. Depuis sa case de départ, un pion peut avancer d'une ou deux cases. 1.e4 est l'un des premiers coups les plus populaires, car il occupe le centre et ouvre la voie à la dame et au fou.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "La tour",
+  "resumen": "Elle se déplace en ligne droite, sur les rangées et les colonnes",
+  "intro": "La **tour** se déplace en ligne droite d'autant de cases qu'elle veut, sur sa rangée ou sa colonne, tant qu'aucune pièce ne la gêne. Elle prend en occupant la case de la pièce adverse. Elle vaut environ **5 pions**.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "La tour blanche peut monter par la colonne d. Prenez le cavalier noir.",
+    "explicacion": "La tour a parcouru toute la colonne d'un coup. Les tours sont très fortes sur les colonnes ouvertes (sans pions).",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "Le pion noir veut se promouvoir en a1. Placez la tour devant lui : amenez-la par la première rangée jusqu'en **a1**.",
+    "explicacion": "La tour bloque la case de promotion et attaque aussi le pion, qui ne peut plus avancer.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "Le fou",
+  "resumen": "Il se déplace en diagonale et ne change jamais de couleur",
+  "intro": "Le **fou** se déplace en diagonale d'autant de cases qu'il veut. Chaque joueur a un fou de cases claires et un fou de cases foncées, qui ne changent jamais de couleur. Il vaut environ **3 pions**.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Prenez la tour noire avec le fou.",
+    "explicacion": "Le fou a traversé l'échiquier par la diagonale c1-h6. Vous avez gagné une tour (5) avec un fou (3) !",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "Les deux fous circulent sur les cases foncées, ils peuvent donc se rencontrer. Amenez votre fou en **d4**, sur la grande diagonale, pour attaquer le fou noir.",
+    "explicacion": "Depuis d4, votre fou attaque celui de c3. Remarquez : un fou de cases claires ne pourrait jamais l'attaquer, car ils n'utilisent pas les mêmes cases.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "La dame",
+  "resumen": "La pièce la plus puissante : tour et fou à la fois",
+  "intro": "La **dame** combine les déplacements de la tour et du fou : en ligne droite et en diagonale, d'autant de cases qu'elle veut. C'est la pièce la plus précieuse après le roi (environ **9 pions**). Prenez-en soin : si vous la sortez trop tôt, l'adversaire l'attaquera en gagnant du temps.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Prenez le cavalier avec la dame.",
+    "explicacion": "La dame est montée par la colonne c, comme une tour.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Maintenant, prenez la tour : en diagonale cette fois… ou pas ? Regardez bien : la tour est en b2, juste sur la diagonale de la dame.",
+    "explicacion": "La dame a pris en diagonale, comme un fou.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "Le cavalier",
+  "resumen": "Il saute en forme de « L »",
+  "intro": "Le **cavalier** se déplace en forme de **L** : deux cases dans une direction et une case perpendiculairement. C'est la seule pièce qui **saute** par-dessus les autres. Il vaut environ **3 pions**. Un cavalier au centre contrôle jusqu'à 8 cases ; dans un coin, seulement 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Prenez le pion avec le cavalier.",
+    "explicacion": "De b1 à c3 : deux cases vers le haut et une vers la droite.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Dans la position initiale, le cavalier est la seule pièce (avec les pions) qui peut bouger. Sortez le cavalier du roi en **f3**.",
+    "explicacion": "On développe tôt les cavaliers vers le centre : « cavalier sur la bande, cavalier en panne ».",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "Le roi",
+  "resumen": "Une case dans n'importe quelle direction",
+  "intro": "Le **roi** se déplace d'une case dans n'importe quelle direction. Il ne peut jamais aller sur une case attaquée par l'adversaire. Si le roi est attaqué, il est en **échec**, et il faut sortir de l'échec au coup suivant.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "La dame noire met votre roi en échec. Mais elle est seule, sans défense : prenez-la avec le roi !",
+    "explicacion": "Le roi peut aussi prendre. Il ne peut le faire que si la pièce n'est pas défendue.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "Le pion et la promotion",
+  "resumen": "Il avance tout droit, prend en diagonale et peut se promouvoir",
+  "intro": "Le **pion** avance d'une case (ou de deux depuis sa case de départ), mais **prend en diagonale**. Il ne recule jamais. S'il atteint la dernière rangée, il **se promeut** : il devient dame, tour, fou ou cavalier (presque toujours dame).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Prenez le pion noir avec votre pion.",
+    "explicacion": "Les pions prennent en diagonale vers l'avant.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Votre pion est à un pas de la dernière rangée. Promouvez-le en dame !",
+    "explicacion": "Une nouvelle dame ! La promotion est un moyen courant de gagner les finales.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Échec et échec et mat",
+  "resumen": "Le but du jeu",
+  "intro": "Faire **échec**, c'est attaquer le roi. L'adversaire doit sortir de l'échec : en déplaçant le roi, en s'interposant ou en prenant la pièce qui donne échec. S'il ne peut faire aucune des trois, c'est **échec et mat** et la partie est finie.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "Le roi noir est enfermé par ses propres pions. Faites mat avec la dame.",
+    "explicacion": "Qe8 est mat : le roi ne peut pas s'échapper car ses pions le bloquent, rien ne peut s'interposer et rien ne peut prendre la dame.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Un autre mat en un coup avec la dame et l'aide de votre roi.",
+    "explicacion": "Qg8 est mat : le roi blanc enlève les cases a7 et b7, et la dame donne échec sur la huitième rangée.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "Le roque",
+  "resumen": "Mettre le roi à l'abri et relier les tours",
+  "intro": "Le **roque** est un coup spécial : le roi se déplace de deux cases vers une tour et la tour saute de l'autre côté du roi. On le joue en touchant d'abord le roi. Il n'est permis que si ni le roi ni cette tour n'ont bougé, qu'il n'y a pas de pièces entre eux, que le roi n'est pas en échec et qu'il ne passe pas par des cases attaquées.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Faites le petit roque : déplacez le roi de e1 à g1.",
+    "explicacion": "Le petit roque (O-O) met le roi à l'abri derrière les pions et amène la tour vers le centre.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "La prise en passant",
+  "resumen": "Une règle spéciale des pions",
+  "intro": "Si un pion avance de **deux cases** et se retrouve juste à côté d'un pion adverse, ce dernier peut le prendre **comme s'il n'avait avancé que d'une case**. Cela n'est possible qu'au coup immédiatement suivant.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Les Noirs viennent de jouer d7-d5. Prenez en passant avec votre pion e5.",
+    "explicacion": "Votre pion arrive en d6 et le pion noir de d5 disparaît.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Nulle et pat",
+  "resumen": "Quand la partie se termine par une égalité",
+  "intro": "Une partie est **nulle** si : un joueur n'a aucun coup légal sans être en échec (**pat**), la même position se répète trois fois, 50 coups passent sans prise ni coup de pion, il ne reste pas assez de matériel pour mater ou les deux joueurs se mettent d'accord.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "Les Noirs jouent… mais ils n'ont aucun coup légal et leur roi n'est pas en échec. C'est **pat** : nulle, même si les Blancs ont une dame de plus.",
+    "explicacion": "Attention à ne pas faire pat quand vous gagnez !"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "Avec la dame, vous devez faire mat, mais attention : un coup fait pat. Trouvez le **mat**.",
+    "explicacion": "Qe8, Qf8 ou Qg7 font mat, entre autres. Si vous aviez joué Qf7, le roi noir n'aurait aucun coup : pat et nulle.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "La valeur des pièces",
+  "resumen": "Combien vaut chaque pièce et comment bien échanger",
+  "intro": "Pour savoir si un échange vous convient, comptez : **pion 1**, **cavalier 3**, **fou 3**, **tour 5**, **dame 9**. Le roi n'a pas de prix : si vous le perdez, vous perdez la partie. Échanger une pièce contre une autre de plus grande valeur, c'est **gagner du matériel**.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Votre cavalier peut prendre deux choses. Choisissez la prise qui gagne le plus.",
+    "explicacion": "Prendre la dame (9) est bien meilleur que le pion (1).",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Le fou noir est en g4 et votre pion f3 l'attaque. Gagnez une pièce !",
+    "explicacion": "Un pion (1) prend un fou (3). Regardez toujours quelles pièces adverses sont attaquées et non défendues.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Mat avec dame et roi",
+  "resumen": "Le premier mat élémentaire à maîtriser",
+  "intro": "Avec **dame et roi** contre roi, on ne gagne qu'en faisant mat. La méthode : avec la dame, enfermez le roi adverse dans une zone de plus en plus petite (à un saut de cavalier de lui), sans échecs inutiles. Quand il est sur le bord, approchez votre roi et faites mat. Et attention au pat !",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "Le roi noir est sur le bord et votre roi lui enlève les cases devant lui. Faites mat.",
+    "explicacion": "La dame contrôle toute la huitième rangée et le roi blanc couvre e7, f7 et g7.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Maintenant, le roi noir est dans le coin. Mat en un.",
+    "explicacion": "Il y a plusieurs mats : Qa2, Qb2 (défendues par votre roi) ou Qg1. Attention à Qc2 ! : le roi noir n'aurait aucun coup et ce serait pat.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Mat avec tour et roi",
+  "resumen": "La tour a besoin de l'aide de son roi",
+  "intro": "Avec **tour et roi**, on peut aussi faire mat, mais il faut amener le roi adverse au bord. Votre roi se place face au roi adverse (en **opposition**) et la tour donne échec sur la rangée du bord.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "Les rois se font face. Faites mat avec la tour.",
+    "explicacion": "Rh8 : la tour couvre la huitième rangée et votre roi les cases de fuite.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "De nouveau, les rois se font face. Mat en un.",
+    "explicacion": "Ra8 est mat.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "Avec deux tours, c'est encore plus facile : l'une coupe le chemin et l'autre fait mat. Trouvez-le.",
+    "explicacion": "C'est le « mat de l'escalier » : une tour sur la septième rangée et l'autre fait mat sur la huitième.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Principes d'ouverture",
+  "resumen": "Centre, développement et roque",
+  "intro": "Dans les premiers coups, suivez trois idées :\n\n1. **Contrôlez le centre** (e4, d4, e5, d5) avec des pions et des pièces.\n2. **Développez** les cavaliers et les fous vers le centre avant de jouer deux fois la même pièce.\n3. **Roquez** tôt pour protéger le roi et relier les tours.\n\nÉvitez de sortir la dame trop tôt et ne bougez pas beaucoup de pions sans nécessité.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Jouez un bon premier coup qui occupe le centre avec un pion.",
+    "explicacion": "Bien ! Occuper le centre donne de l'espace à vos pièces.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "Après 1.e4 e5, développez un cavalier vers le centre (en attaquant quelque chose si possible).",
+    "explicacion": "Nf3 développe et attaque en plus le pion e5.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "Vous avez déjà sorti le cavalier et le fou de l'aile roi. Mettez votre roi à l'abri.",
+    "explicacion": "Roquer tôt est l'une des meilleures habitudes à prendre.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "Le coup du berger",
+  "resumen": "Le piège le plus célèbre (et comment l'éviter)",
+  "intro": "Le **coup du berger** vise la case **f7** (ou f2), la plus faible au début car seul le roi la défend. La dame et le fou s'unissent contre elle. Il est facile à éviter quand on le connaît.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Les Noirs ont été négligents avec 3…Nf6. Faites mat en un coup.",
+    "explicacion": "Qxf7 est mat : le fou c4 défend la dame et le roi n'a aucune issue.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Maintenant, vous jouez les Noirs. La dame et le fou menacent mat en f7. Défendez-vous.",
+    "explicacion": "g6 bloque la diagonale et attaque la dame ; Qe7 ou Qf6 défendent aussi f7.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "L'attaque double (fourchette)",
+  "resumen": "Attaquer deux pièces à la fois",
+  "intro": "Une **attaque double** menace deux pièces à la fois : l'adversaire ne peut en sauver qu'une. Le cavalier est le roi des fourchettes, mais n'importe quelle pièce (même un pion) peut en faire. Les meilleures donnent **échec**, car elles obligent le roi à bouger.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Trouvez la fourchette de cavalier qui attaque le roi et la tour en même temps.",
+    "explicacion": "Nc7+ attaque le roi et la tour. Le roi doit bouger et le cavalier prend la tour.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Maintenant avec la dame : trouvez un échec qui attaque aussi la tour noire.",
+    "explicacion": "Qa4+ donne échec en diagonale et attaque la tour sur la quatrième rangée. Le roi s'écarte et la dame prend la tour.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "Le clouage",
+  "resumen": "Une pièce qui ne peut pas bouger",
+  "intro": "Une pièce est **clouée** quand elle ne peut pas bouger sans exposer une pièce plus précieuse derrière elle. Si c'est le roi qui est derrière, le clouage est **absolu** : la bouger serait illégal.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Clouez le cavalier noir sur son roi.",
+    "explicacion": "Bb5 : le cavalier c6 ne peut pas bouger, car il laisserait son roi en échec.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "Le cavalier d2 est cloué… sur sa propre dame ! Profitez-en pour gagner du matériel.",
+    "explicacion": "La tour prend le cavalier : Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "L'enfilade",
+  "resumen": "Le clouage à l'envers",
+  "intro": "Dans une **enfilade**, on attaque d'abord la pièce la plus précieuse ; quand elle s'écarte, celle qui était derrière est exposée.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Donnez échec avec le fou de sorte que, quand le roi s'écarte, vous puissiez prendre la tour.",
+    "explicacion": "Bb2+ : le roi quitte la diagonale et le fou prend la tour g7.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "Le mat du couloir",
+  "resumen": "Quand les pions enferment leur propre roi",
+  "intro": "Si le roi a roqué et que ses pions sont restés en place sans « fenêtre » (une case pour s'échapper), une tour ou une dame sur la dernière rangée peut faire **mat du couloir**. C'est pourquoi il est parfois utile de jouer à temps un pion du roque (h3 ou h6).",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Faites mat du couloir.",
+    "explicacion": "Rd8 est mat : le roi n'a aucune case libre.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "L'attaque à la découverte",
+  "resumen": "Déplacer une pièce pour qu'une autre attaque",
+  "intro": "Dans une **attaque à la découverte**, une pièce s'écarte et laisse attaquer une autre pièce qui était derrière. Si la pièce qui s'écarte attaque aussi quelque chose, l'adversaire ne peut pas parer les deux menaces. Si la pièce de derrière donne échec, on parle d'**échec à la découverte**.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "Le cavalier bloque la colonne de votre tour. Déplacez-le avec échec à la découverte… en prenant quelque chose !",
+    "explicacion": "Nxc5+ : la tour donne échec et le cavalier a pris la dame.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "Le mat étouffé",
+  "resumen": "Le cavalier mate un roi étouffé par ses pièces",
+  "intro": "Le **mat étouffé** est donné par un cavalier quand le roi adverse est entouré de ses propres pièces et ne peut pas bouger.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Faites mat avec le cavalier.",
+    "explicacion": "Nf7 est mat : le roi est entouré par sa tour et ses pions.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Pions passés",
+  "resumen": "Un pion sans adversaire devant vaut de l'or",
+  "intro": "Un **pion passé** n'a pas de pion adverse devant lui ni sur les colonnes voisines : seules les pièces peuvent l'arrêter. En finale, il décide souvent de la partie. Règle : « les pions passés doivent avancer ».",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "C'est une position classique : avec trois pions contre trois, vous pouvez **créer un pion passé** par une percée. Commencez.",
+    "explicacion": "b6 ! Si axb6, c6 ! et après bxc6, a6 va à dame. Si cxb6, a6 ! et après bxa6, c6 va à dame.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Tours sur les colonnes ouvertes",
+  "resumen": "Où placer les tours",
+  "intro": "Une **colonne ouverte** n'a pas de pions. Les tours y sont plus fortes car elles peuvent entrer dans le camp adverse, surtout sur la **septième rangée**. Placez vos tours sur les colonnes ouvertes avant votre adversaire.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "Les colonnes d et e sont ouvertes. Amenez une tour sur l'une d'elles.",
+    "explicacion": "Les tours sur les colonnes ouvertes contrôlent plus de cases et menacent d'entrer en septième.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "Bon fou et mauvais fou",
+  "resumen": "Les pions décident de la qualité de vos fous",
+  "intro": "Un fou est **mauvais** quand beaucoup de vos propres pions sont sur des cases de sa couleur : ils bouchent ses diagonales. Il est **bon** quand ses diagonales sont libres. Idée pratique : placez vos pions sur des cases de la couleur opposée à celle de votre fou.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "Le fou blanc de d3 circule sur les cases claires, et les pions blancs de a4, b5, c4 et e4 sont aussi sur des cases claires : ils bouchent ses diagonales. C'est un **mauvais fou**. Le fou noir de d6 a le même problème avec ses pions sur cases foncées (a5, b6, c5 et e5).",
+    "explicacion": "Quand vous faites un plan, pensez au fou qui vous restera après les échanges."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "La règle du carré",
+  "resumen": "Le roi arrivera-t-il à temps pour arrêter le pion ?",
+  "intro": "Pour savoir si un roi rattrape un pion passé, imaginez un **carré** allant du pion à sa case de promotion. Si le roi est dans le carré (ou peut y entrer à son coup), il rattrape le pion.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Les Noirs jouent. Déplacez le roi pour entrer dans le carré du pion et le rattraper.",
+    "explicacion": "Le carré du pion a4 va de a4 à e8. Ke5 ou Ke4 y entrent et le roi arrivera à temps.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "L'opposition",
+  "resumen": "La clé des finales de pions",
+  "intro": "Deux rois sont en **opposition** quand ils sont sur la même colonne (ou rangée) avec une case entre eux. Celui qui **n'a pas** à jouer « a l'opposition » : l'autre roi doit céder le passage. Dans les finales roi et pion contre roi, avoir l'opposition décide souvent entre gagner et faire nulle.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "Le roi blanc est sur la sixième rangée, devant son pion : cette position gagne toujours. Déplacez le roi sur le côté pour que le pion puisse avancer.",
+    "explicacion": "Kd6 ou Kf6 : le roi ouvre la voie au pion et l'escorte jusqu'à la promotion.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "Les rois sont en opposition à distance (sur la même colonne, avec un nombre impair de cases entre eux) et c'est aux Noirs de jouer : ils devront céder du terrain. Jouez n'importe quel coup de roi.",
+    "explicacion": "Celui qui n'a pas à jouer a l'opposition. Le roi blanc pourra maintenant avancer devant son pion.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "La défense Philidor",
+  "resumen": "Comment faire nulle avec tour contre tour et pion",
+  "intro": "Dans les finales **tour et pion contre tour**, le défenseur peut faire nulle avec la position de Philidor : le roi devant le pion et la tour sur la **troisième rangée** (la sixième pour les Noirs), pour empêcher le roi adverse d'avancer. Quand le pion avance sur cette rangée, la tour passe derrière et donne des échecs de loin.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Les Noirs jouent. Placez la tour sur la sixième rangée pour empêcher le roi blanc d'avancer.",
+    "explicacion": "Ra6 : si le pion avance en e6, la tour ira sur la première rangée et donnera des échecs par derrière.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]

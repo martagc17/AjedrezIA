@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "The board and the pieces",
+  "resumen": "Squares, files, ranks and the starting position",
+  "intro": "Chess is played on a board of **64 squares**, light and dark. The columns (files) are named with letters (from **a** to **h**) and the rows (ranks) with numbers (from **1** to **8**). So every square has a name: **e4**, **d5**, **a1**…\n\nEach player starts with 16 pieces: 8 pawns, 2 rooks, 2 knights, 2 bishops, a queen and a king. The goal is to **checkmate** the opponent's king.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "This is the starting position. The bottom-right corner square (h1) is always **light**. The queen starts on her own color: the white queen on d1 (light) and the black one on d8 (dark).",
+    "explicacion": "Remember: \"queen on her color\". White always moves first."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "White starts. Move the king's pawn two squares forward: from **e2** to **e4**.",
+    "explicacion": "Very good. From its starting square, a pawn can advance one or two squares. 1.e4 is one of the most popular first moves because it takes the center and opens the way for the queen and the bishop.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "The rook",
+  "resumen": "Moves in straight lines, along ranks and files",
+  "intro": "The **rook** moves in a straight line as many squares as it likes, along its rank or file, as long as there are no pieces in the way. It captures by moving onto the opponent's piece. It's worth about **5 pawns**.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "The white rook can go up the d-file. Capture the black knight.",
+    "explicacion": "The rook crossed the whole file in one go. Rooks are very strong on open files (without pawns).",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "The black pawn wants to promote on a1. Put your rook in front of it: take it along the first rank to **a1**.",
+    "explicacion": "The rook blocks the promotion square and also attacks the pawn, which can no longer advance.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "The bishop",
+  "resumen": "Moves diagonally and never changes color",
+  "intro": "The **bishop** moves diagonally as many squares as it likes. Each player has a light-squared bishop and a dark-squared bishop, and they never change color. It's worth about **3 pawns**.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Capture the black rook with the bishop.",
+    "explicacion": "The bishop crossed the board along the c1-h6 diagonal. You won a rook (5) with a bishop (3)!",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "Both bishops travel on dark squares, so they can meet. Take your bishop to **d4**, on the long diagonal, to attack the black bishop.",
+    "explicacion": "From d4 your bishop attacks the one on c3. Note: a light-squared bishop could never attack it, because they don't use the same squares.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "The queen",
+  "resumen": "The most powerful piece: rook and bishop in one",
+  "intro": "The **queen** combines the moves of the rook and the bishop: straight and diagonal, as many squares as she likes. She's the most valuable piece after the king (about **9 pawns**). Look after her: if you bring her out too early, your opponent will attack her and gain time.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Capture the knight with the queen.",
+    "explicacion": "The queen went up the c-file like a rook.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Now capture the rook: diagonally this time… or not? Look closely: the rook is on b2, right on the queen's diagonal.",
+    "explicacion": "The queen captured diagonally, like a bishop.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "The knight",
+  "resumen": "Jumps in an \"L\" shape",
+  "intro": "The **knight** moves in an **L** shape: two squares in one direction and one at a right angle. It's the only piece that **jumps** over the others. It's worth about **3 pawns**. A knight in the center controls up to 8 squares; in a corner, only 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Capture the pawn with the knight.",
+    "explicacion": "From b1 to c3: two squares up and one to the right.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "In the starting position, the knight is the only piece (apart from the pawns) that can move. Bring the king's knight out to **f3**.",
+    "explicacion": "Knights are developed early towards the center: \"a knight on the rim is dim\".",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "The king",
+  "resumen": "One square in any direction",
+  "intro": "The **king** moves one square in any direction. It can never go to a square attacked by the opponent. If the king is attacked, it's in **check**, and you must get out of check on your next move.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "The black queen is checking your king. But she's alone, undefended: capture her with the king!",
+    "explicacion": "The king can capture too. It can only do so if the piece is not defended.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "The pawn and promotion",
+  "resumen": "Moves straight, captures diagonally and can promote",
+  "intro": "The **pawn** moves one square forward (or two from its starting square), but **captures diagonally**. It never moves back. If it reaches the last rank, it **promotes**: it becomes a queen, rook, bishop or knight (almost always a queen).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Capture the black pawn with your pawn.",
+    "explicacion": "Pawns capture diagonally forward.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Your pawn is one step from the last rank. Promote it to a queen!",
+    "explicacion": "A new queen! Promoting is a common way to win endgames.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Check and checkmate",
+  "resumen": "The goal of the game",
+  "intro": "Giving **check** means attacking the king. The opponent must get out of check: by moving the king, blocking the attack or capturing the checking piece. If none of the three is possible, it's **checkmate** and the game is over.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "The black king is boxed in by its own pawns. Checkmate with the queen.",
+    "explicacion": "Qe8 is mate: the king can't escape because its pawns block it, nothing can block the check and nothing can capture the queen.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Another mate in one with the queen and the help of your king.",
+    "explicacion": "Qg8 is mate: the white king takes away a7 and b7, and the queen gives check along the eighth rank.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "Castling",
+  "resumen": "Get the king to safety and connect the rooks",
+  "intro": "**Castling** is a special move: the king moves two squares towards a rook and the rook jumps to the other side of the king. You make it by touching the king first. It's only allowed if neither the king nor that rook has moved, there are no pieces in between, the king isn't in check and doesn't pass through attacked squares.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Castle kingside: move the king from e1 to g1.",
+    "explicacion": "Kingside castling (O-O) leaves the king protected behind the pawns and brings the rook towards the center.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "En passant",
+  "resumen": "A special pawn rule",
+  "intro": "If a pawn advances **two squares** and lands right next to an opponent's pawn, that pawn can capture it **as if it had advanced only one**. It can only be done on the very next move.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Black has just played d7-d5. Capture en passant with your e5 pawn.",
+    "explicacion": "Your pawn ends up on d6 and the black pawn on d5 disappears.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Draws and stalemate",
+  "resumen": "When the game ends in a draw",
+  "intro": "A game ends in a **draw** if: a player has no legal moves but is not in check (**stalemate**), the same position is repeated three times, 50 moves go by without captures or pawn moves, there isn't enough material to mate, or both players agree.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "It's Black's move… but they have no legal move and their king isn't in check. It's **stalemate**: a draw, even though White is a queen up.",
+    "explicacion": "Be careful not to stalemate your opponent when you're winning!"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "With the queen you must give mate, but careful: one move stalemates the king. Find the **mate**.",
+    "explicacion": "Qe8, Qf8 or Qg7 are mate, among others. If you had played Qf7, the black king would have no moves: stalemate and a draw.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "The value of the pieces",
+  "resumen": "How much each piece is worth and how to trade well",
+  "intro": "To decide whether a trade suits you, count: **pawn 1**, **knight 3**, **bishop 3**, **rook 5**, **queen 9**. The king is priceless: if you lose it, you lose the game. Trading a piece for one of higher value is **winning material**.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Your knight can capture two things. Choose the capture that wins the most.",
+    "explicacion": "Capturing the queen (9) is much better than the pawn (1).",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "The black bishop is on g4 and your f3 pawn attacks it. Win a piece!",
+    "explicacion": "A pawn (1) takes a bishop (3). Always look for which of your opponent's pieces are attacked and undefended.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Mate with queen and king",
+  "resumen": "The first basic mate you must master",
+  "intro": "With **queen and king** against king you can only win by giving mate. The method: with the queen, shut the enemy king into a smaller and smaller area (a knight's jump away from it), without useless checks. When it's on the edge, bring your king closer and give mate. And be careful not to stalemate it!",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "The black king is on the edge and your king takes away the squares in front of it. Give mate.",
+    "explicacion": "The queen controls the whole eighth rank and the white king covers e7, f7 and g7.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Now the black king is in the corner. Mate in one.",
+    "explicacion": "There are several mates: Qa2, Qb2 (defended by your king) or Qg1. Careful with Qc2!: the black king would have no moves and it would be stalemate.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Mate with rook and king",
+  "resumen": "The rook needs help from its king",
+  "intro": "With **rook and king** you can also give mate, but you have to drive the enemy king to the edge. Your king stands facing the enemy king (in **opposition**) and the rook gives check along the edge rank.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "The kings are facing each other. Give mate with the rook.",
+    "explicacion": "Rh8: the rook covers the eighth rank and your king covers the escape squares.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "Again the kings face each other. Mate in one.",
+    "explicacion": "Ra8 is mate.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "With two rooks it's even easier: one cuts the king off and the other gives mate. Find it.",
+    "explicacion": "It's the \"ladder mate\": one rook on the seventh rank and the other gives mate on the eighth.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Opening principles",
+  "resumen": "Center, development and castling",
+  "intro": "In the first moves follow three ideas:\n\n1. **Control the center** (e4, d4, e5, d5) with pawns and pieces.\n2. **Develop** your knights and bishops towards the center before moving the same piece twice.\n3. **Castle** early to protect the king and connect the rooks.\n\nAvoid bringing the queen out too early and don't move lots of pawns without need.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Play a good first move that takes the center with a pawn.",
+    "explicacion": "Good! Taking the center gives your pieces space.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "After 1.e4 e5, develop a knight towards the center (attacking something, if possible).",
+    "explicacion": "Nf3 develops and also attacks the e5 pawn.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "You've already brought out the kingside knight and bishop. Put your king in safety.",
+    "explicacion": "Castling early is one of the best habits you can have.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "Scholar's mate",
+  "resumen": "The most famous trap (and how to avoid it)",
+  "intro": "**Scholar's mate** attacks the **f7** square (or f2), the weakest at the start because only the king defends it. The queen and bishop team up against it. It's easy to avoid if you know it exists.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Black has been careless with 3…Nf6. Mate in one.",
+    "explicacion": "Qxf7 is mate: the c4 bishop defends the queen and the king has no way out.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Now you play Black. The queen and bishop threaten mate on f7. Defend yourself.",
+    "explicacion": "g6 blocks the diagonal and attacks the queen; Qe7 or Qf6 also defend f7.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "The double attack (fork)",
+  "resumen": "Attacking two pieces at once",
+  "intro": "A **double attack** threatens two pieces at once: the opponent can only save one. The knight is the king of forks, but any piece (even a pawn) can make them. The best ones give **check**, because they force the king to move.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Find the knight fork that attacks the king and the rook at the same time.",
+    "explicacion": "Nc7+ attacks the king and the rook. The king has to move and the knight takes the rook.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Now with the queen: find a check that also attacks the black rook.",
+    "explicacion": "Qa4+ gives check along the diagonal and attacks the rook along the fourth rank. The king steps aside and the queen takes the rook.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "The pin",
+  "resumen": "A piece that can't move",
+  "intro": "A piece is **pinned** when it can't move because it would expose a more valuable piece behind it. If the king is behind, the pin is **absolute**: moving it would be illegal.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Pin the black knight to its king.",
+    "explicacion": "Bb5: the c6 knight can't move because it would leave the king in check.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "The d2 knight is pinned… to its own queen! Take advantage and win material.",
+    "explicacion": "The rook takes the knight: Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "The skewer",
+  "resumen": "A pin in reverse",
+  "intro": "In a **skewer** you first attack the more valuable piece; when it moves away, the piece behind it is exposed.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Give check with the bishop so that, when the king steps aside, you can take the rook.",
+    "explicacion": "Bb2+: the king leaves the diagonal and the bishop takes the g7 rook.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "Back-rank mate",
+  "resumen": "When the pawns trap their own king",
+  "intro": "If the king is castled and its pawns are still in place with no \"window\" (a gap to escape), a rook or queen on the back rank can give **back-rank mate**. That's why it's sometimes wise to move a castle pawn (h3 or h6) in time.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Give back-rank mate.",
+    "explicacion": "Rd8 is mate: the king has no free square.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "The discovered attack",
+  "resumen": "Move a piece so another one attacks",
+  "intro": "In a **discovered attack** a piece moves away and lets another one behind it attack. If the piece that moves also attacks something, the opponent can't deal with both threats. If the piece behind gives check, it's called a **discovered check**.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "The knight blocks your rook's file. Move it with discovered check… and capture something!",
+    "explicacion": "Nxc5+: the rook gives check and the knight has taken the queen.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "Smothered mate",
+  "resumen": "The knight mates a king hemmed in by its own pieces",
+  "intro": "**Smothered mate** is given by a knight when the enemy king is surrounded by its own pieces and can't move.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Give mate with the knight.",
+    "explicacion": "Nf7 is mate: the king is surrounded by its rook and its pawns.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Passed pawns",
+  "resumen": "A pawn with no enemies ahead is worth gold",
+  "intro": "A **passed pawn** has no enemy pawns in front of it or on the neighbouring files: nothing stops it but pieces. In endgames it often decides the game. Rule: \"passed pawns must be pushed\".",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "This is a classic position: with three pawns against three you can **create a passed pawn** with a breakthrough. Go.",
+    "explicacion": "b6! If axb6, c6! and after bxc6, a6 promotes. If cxb6, a6! and after bxa6, c6 promotes.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Rooks on open files",
+  "resumen": "Where to put your rooks",
+  "intro": "An **open file** has no pawns. Rooks are stronger on them because they can enter the opponent's camp, especially on the **seventh rank**. Put your rooks on the open files before your opponent does.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "The d- and e-files are open. Bring a rook to one of them.",
+    "explicacion": "Rooks on open files control more squares and threaten to reach the seventh rank.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "Good bishop and bad bishop",
+  "resumen": "Your pawns decide the quality of your bishops",
+  "intro": "A bishop is **bad** when many of your own pawns are on squares of its color: they block its diagonals. It's **good** when its diagonals are free. Practical idea: put your pawns on squares of the opposite color to your bishop.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "The white bishop on d3 travels on light squares, and the white pawns on a4, b5, c4 and e4 are on light squares too: they block its diagonals. It's a **bad bishop**. The black bishop on d6 has the same problem with its pawns on dark squares (a5, b6, c5 and e5).",
+    "explicacion": "When you make plans, think about which bishop you'll be left with after the trades."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "The rule of the square",
+  "resumen": "Will the king catch the pawn in time?",
+  "intro": "To know whether a king can catch a passed pawn, imagine a **square** from the pawn to its promotion square. If the king is inside the square (or can enter it on its move), it catches the pawn.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Black to move. Move the king into the pawn's square to catch it.",
+    "explicacion": "The square of the a4 pawn goes from a4 to e8. Ke5 or Ke4 enter it and the king will arrive in time.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "The opposition",
+  "resumen": "The key to pawn endgames",
+  "intro": "Two kings are in **opposition** when they're on the same file (or rank) with one square between them. The side that **doesn't** have to move \"has the opposition\": the other king has to give way. In king and pawn against king endgames, having the opposition often decides between winning and drawing.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "The white king is on the sixth rank, in front of its pawn: this position always wins. Move the king to one side so the pawn can advance.",
+    "explicacion": "Kd6 or Kf6: the king makes way for the pawn and escorts it to promotion.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "The kings are in distant opposition (on the same file, with an odd number of squares between them) and it's Black to move: they'll have to give ground. Make any king move.",
+    "explicacion": "The side that doesn't have to move has the opposition. Now the white king will be able to advance in front of its pawn.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "The Philidor defense",
+  "resumen": "How to draw with rook against rook and pawn",
+  "intro": "In **rook and pawn against rook** endgames, the defender can draw with the Philidor position: the king in front of the pawn and the rook on the **third rank** (the sixth for Black), stopping the enemy king from advancing. When the pawn reaches that rank, the rook goes to the back and gives checks from a distance.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Black to move. Put the rook on the sixth rank to stop the white king from advancing.",
+    "explicacion": "Ra6: if the pawn advances to e6, the rook will go to the first rank and give checks from behind.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]

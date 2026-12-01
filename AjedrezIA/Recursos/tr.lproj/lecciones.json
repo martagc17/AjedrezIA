@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "Tahta ve taşlar",
+  "resumen": "Kareler, sütunlar, yataylar ve başlangıç konumu",
+  "intro": "Satranç, açık ve koyu renkli **64 kareden** oluşan bir tahtada oynanır. Sütunlar harflerle (**a**'dan **h**'ye), yataylar sayılarla (**1**'den **8**'e) adlandırılır. Böylece her karenin bir adı vardır: **e4**, **d5**, **a1**…\n\nHer oyuncu 16 taşla başlar: 8 piyon, 2 kale, 2 at, 2 fil, bir vezir ve bir şah. Amaç rakip şahı **mat** etmektir.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Bu başlangıç konumudur. Sağ alt köşedeki kare (h1) her zaman **açık renklidir**. Vezir kendi rengindeki karede başlar: beyaz vezir d1'de (açık), siyah vezir d8'de (koyu).",
+    "explicacion": "Unutma: «vezir kendi renginde». İlk hamleyi her zaman beyaz yapar."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Beyaz başlar. Şah piyonunu iki kare ileri sür: **e2**'den **e4**'e.",
+    "explicacion": "Çok iyi. Başlangıç karesindeki piyon bir ya da iki kare ilerleyebilir. 1.e4 en popüler ilk hamlelerden biridir; merkezi tutar ve vezirle file yol açar.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "Kale",
+  "resumen": "Yataylar ve sütunlar boyunca düz gider",
+  "intro": "**Kale**, arada taş olmadığı sürece kendi yatayı veya sütunu boyunca istediği kadar düz gider. Rakip taşın karesine giderek onu alır. Değeri yaklaşık **5 piyondur**.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "Beyaz kale d sütunu boyunca yukarı çıkabilir. Siyah atı al.",
+    "explicacion": "Kale tek hamlede bütün sütunu geçti. Kaleler açık sütunlarda (piyonsuz) çok güçlüdür.",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "Siyah piyon a1'de terfi etmek istiyor. Kaleyi önüne koy: birinci yatay boyunca **a1**'e götür.",
+    "explicacion": "Kale terfi karesini kapatır ve piyona da saldırır; piyon artık ilerleyemez.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "Fil",
+  "resumen": "Çapraz gider ve rengini asla değiştirmez",
+  "intro": "**Fil** çapraz olarak istediği kadar gider. Her oyuncunun bir açık kare fili ve bir koyu kare fili vardır ve bunlar renk asla değiştirmez. Değeri yaklaşık **3 piyondur**.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Fille siyah kaleyi al.",
+    "explicacion": "Fil c1-h6 çaprazından tahtayı geçti. Bir fil (3) karşılığında bir kale (5) kazandın!",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "İki fil de koyu karelerde gider, bu yüzden karşılaşabilirler. Siyah file saldırmak için filini büyük çapraz üzerindeki **d4**'e götür.",
+    "explicacion": "d4'ten filin c3'teki file saldırır. Dikkat et: açık kare fili ona asla saldıramaz, çünkü aynı karelerde gitmezler.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "Vezir",
+  "resumen": "En güçlü taş: kale ve fil bir arada",
+  "intro": "**Vezir**, kale ile filin hareketlerini birleştirir: düz ve çapraz, istediği kadar kare. Şahtan sonra en değerli taştır (yaklaşık **9 piyon**). Onu koru: çok erken çıkarırsan rakip ona saldırarak tempo kazanır.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Vezirle atı al.",
+    "explicacion": "Vezir, bir kale gibi c sütunundan yukarı çıktı.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Şimdi kaleyi al: bu sefer çapraz… yoksa değil mi? İyi bak: kale b2'de, tam vezirin çaprazında.",
+    "explicacion": "Vezir bir fil gibi çapraz aldı.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "At",
+  "resumen": "«L» şeklinde zıplar",
+  "intro": "**At**, **L** şeklinde gider: bir yönde iki kare, sonra dik açıyla bir kare. Diğer taşların üzerinden **atlayabilen** tek taştır. Değeri yaklaşık **3 piyondur**. Merkezdeki at 8 kareye kadar kontrol eder; köşede ise yalnızca 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Atla piyonu al.",
+    "explicacion": "b1'den c3'e: iki kare yukarı ve bir kare sağa.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Başlangıç konumunda piyonlar dışında hareket edebilen tek taş attır. Şah atını **f3**'e çıkar.",
+    "explicacion": "Atlar erkenden merkeze doğru geliştirilir: «kenardaki at, işe yaramaz at».",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "Şah",
+  "resumen": "Her yöne bir kare",
+  "intro": "**Şah** her yöne bir kare gider. Rakibin saldırdığı bir kareye asla gidemez. Şah saldırı altındaysa **şah çekilmiş** demektir ve bir sonraki hamlede şahtan kurtulmak gerekir.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "Siyah vezir şahına şah çekiyor. Ama yalnız ve korumasız: onu şahla al!",
+    "explicacion": "Şah da taş alabilir, ancak yalnızca korunmayan taşları.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "Piyon ve terfi",
+  "resumen": "Düz ilerler, çapraz alır ve terfi edebilir",
+  "intro": "**Piyon** bir kare ileri gider (başlangıç karesinden iki kare de gidebilir), ama **çapraz alır**. Asla geri gitmez. Son yataya ulaşırsa **terfi eder**: vezir, kale, fil veya ata dönüşür (neredeyse her zaman vezire).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Piyonunla siyah piyonu al.",
+    "explicacion": "Piyonlar ileriye doğru çapraz alır.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Piyonun son yataya bir adım uzakta. Onu vezire terfi ettir!",
+    "explicacion": "Yeni bir vezir! Terfi, oyun sonlarını kazanmanın yaygın bir yoludur.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Şah ve mat",
+  "resumen": "Oyunun amacı",
+  "intro": "**Şah çekmek**, şaha saldırmaktır. Rakip şahtan kurtulmalıdır: şahı oynatarak, saldırının önünü kapatarak ya da şah çeken taşı alarak. Bunların hiçbirini yapamazsa **mat** olur ve oyun biter.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "Siyah şah kendi piyonları tarafından hapsedilmiş. Vezirle mat et.",
+    "explicacion": "Qe8 mattır: şah kaçamaz çünkü piyonları yolunu kapatıyor, kimse şahın önünü kapatamaz ve kimse veziri alamaz.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Vezirle ve şahının yardımıyla bir hamlede bir mat daha.",
+    "explicacion": "Qg8 mattır: beyaz şah a7 ve b7 karelerini tutar, vezir de sekizinci yataydan şah çeker.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "Rok",
+  "resumen": "Şahı güvenceye almak ve kaleleri bağlamak",
+  "intro": "**Rok** özel bir hamledir: şah bir kaleye doğru iki kare gider ve kale şahın diğer yanına atlar. Önce şaha dokunularak yapılır. Ancak ne şah ne de o kale daha önce oynamamışsa, aralarında taş yoksa, şah şah altında değilse ve saldırı altındaki karelerden geçmiyorsa yapılabilir.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Kısa rok yap: şahı e1'den g1'e götür.",
+    "explicacion": "Kısa rok (O-O) şahı piyonların arkasında korur ve kaleyi merkeze getirir.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "Geçerken alma",
+  "resumen": "Piyonlara özel bir kural",
+  "intro": "Bir piyon **iki kare** ilerleyip rakip bir piyonun hemen yanına gelirse, o rakip piyon onu **sanki yalnızca bir kare ilerlemiş gibi** alabilir. Bu yalnızca hemen bir sonraki hamlede yapılabilir.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Siyah az önce d7-d5 oynadı. e5'teki piyonunla geçerken al.",
+    "explicacion": "Piyonun d6'ya gider ve d5'teki siyah piyon tahtadan kalkar.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Beraberlik ve pat",
+  "resumen": "Oyun ne zaman berabere biter",
+  "intro": "Bir oyun şu durumlarda **berabere** biter: bir oyuncunun hiç geçerli hamlesi yoksa ama şah altında değilse (**pat**), aynı konum üç kez tekrarlanırsa, taş alınmadan ve piyon oynanmadan 50 hamle geçerse, mat için yeterli taş kalmazsa ya da iki oyuncu anlaşırsa.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "Sıra siyahta… ama hiç geçerli hamlesi yok ve şahı şah altında değil. Bu **pat**: beyaz bir vezir önde olsa bile berabere.",
+    "explicacion": "Kazanırken rakibi pat etmemeye dikkat et!"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "Vezirle mat etmelisin ama dikkat: şahı pat eden bir hamle var. **Matı** bul.",
+    "explicacion": "Qe8, Qf8 veya Qg7 mattır, başkaları da var. Qf7 oynasaydın siyah şahın hiç hamlesi kalmazdı: pat ve beraberlik.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "Taşların değeri",
+  "resumen": "Her taşın değeri ve doğru değişim",
+  "intro": "Bir değişimin işine yarayıp yaramadığını anlamak için şöyle say: **piyon 1**, **at 3**, **fil 3**, **kale 5**, **vezir 9**. Şahın değeri ölçülemez: onu kaybedersen oyunu kaybedersin. Bir taşı daha değerli bir taşla değişmek **malzeme kazanmak** demektir.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Atın iki şey alabilir. En çok kazandıranı seç.",
+    "explicacion": "Veziri (9) almak piyonu (1) almaktan çok daha iyidir.",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Siyah fil g4'te ve f3'teki piyonun ona saldırıyor. Bir taş kazan!",
+    "explicacion": "Bir piyon (1) bir fili (3) yer. Rakibin hangi taşlarının saldırı altında ve korumasız olduğuna her zaman bak.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Vezir ve şahla mat",
+  "resumen": "Öğrenmen gereken ilk temel mat",
+  "intro": "**Vezir ve şah**la şaha karşı ancak mat ederek kazanılır. Yöntem: veziri kullanarak rakip şahı giderek küçülen bir alana hapset (ondan bir at sıçrayışı uzakta), boş yere şah çekmeden. Kenara geldiğinde şahını yaklaştır ve mat et. Ve pat etmemeye dikkat et!",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "Siyah şah kenarda ve senin şahın önündeki kareleri tutuyor. Mat et.",
+    "explicacion": "Vezir bütün sekizinci yatayı, beyaz şah da e7, f7 ve g7'yi kontrol ediyor.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Şimdi siyah şah köşede. Bir hamlede mat.",
+    "explicacion": "Birkaç mat var: Qa2, Qb2 (şahın tarafından korunan) ya da Qg1. Qc2'ye dikkat!: siyah şahın hamlesi kalmaz ve pat olur.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Kale ve şahla mat",
+  "resumen": "Kalenin kendi şahının yardımına ihtiyacı var",
+  "intro": "**Kale ve şah**la da mat edilebilir ama rakip şahı kenara itmek gerekir. Kendi şahın rakip şahın karşısına (**muhalefet** konumuna) yerleşir ve kale kenar yatayından şah çeker.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "Şahlar karşı karşıya. Kaleyle mat et.",
+    "explicacion": "Rh8: kale sekizinci yatayı, şahın da kaçış karelerini tutuyor.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "Yine şahlar karşı karşıya. Bir hamlede mat.",
+    "explicacion": "Ra8 mattır.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "İki kaleyle daha da kolay: biri yolu keser, diğeri mat eder. Bul onu.",
+    "explicacion": "Bu «merdiven matı»dır: bir kale yedinci yatayda, diğeri sekizinci yatayda mat eder.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Açılış ilkeleri",
+  "resumen": "Merkez, gelişim ve rok",
+  "intro": "İlk hamlelerde üç fikri izle:\n\n1. Piyonlar ve taşlarla **merkezi kontrol et** (e4, d4, e5, d5).\n2. Aynı taşı iki kez oynamadan önce atları ve filleri merkeze doğru **geliştir**.\n3. Şahı korumak ve kaleleri bağlamak için erken **rok yap**.\n\nVeziri çok erken çıkarma ve gereksiz yere çok piyon oynama.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Merkezi bir piyonla tutan iyi bir ilk hamle yap.",
+    "explicacion": "Güzel! Merkezi tutmak taşlarına alan sağlar.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "1.e4 e5'ten sonra bir atı merkeze doğru geliştir (mümkünse bir şeye saldırarak).",
+    "explicacion": "Nf3 gelişir ve ayrıca e5'teki piyona saldırır.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "Şah kanadındaki atı ve fili çıkardın bile. Şahını güvenceye al.",
+    "explicacion": "Erken rok yapmak edinebileceğin en iyi alışkanlıklardan biridir.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "Çoban matı",
+  "resumen": "En ünlü tuzak (ve ondan nasıl kaçınılır)",
+  "intro": "**Çoban matı**, başlangıçta yalnızca şah tarafından korunduğu için en zayıf kare olan **f7**'yi (veya f2'yi) hedef alır. Vezir ve fil birlikte ona saldırır. Varlığını biliyorsan kaçınmak kolaydır.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Siyah 3…Nf6 ile dikkatsizlik yaptı. Bir hamlede mat et.",
+    "explicacion": "Qxf7 mattır: c4'teki fil veziri korur ve şahın kaçacak yeri yoktur.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Şimdi siyahla oynuyorsun. Vezir ve fil f7'de mat tehdidi yapıyor. Savun.",
+    "explicacion": "g6 çaprazı kapatır ve veziri tehdit eder; Qe7 veya Qf6 de f7'yi korur.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "Çatal (çifte saldırı)",
+  "resumen": "İki taşa aynı anda saldırmak",
+  "intro": "**Çifte saldırı**, iki taşı aynı anda tehdit eder: rakip yalnızca birini kurtarabilir. At çatalların kralıdır ama her taş (piyon bile) çatal yapabilir. En iyileri **şah** çekenlerdir, çünkü şahı oynamaya zorlarlar.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Şaha ve kaleye aynı anda saldıran at çatalını bul.",
+    "explicacion": "Nc7+ şaha ve kaleye saldırır. Şah kaçmak zorunda ve at kaleyi alır.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Şimdi vezirle: siyah kaleye de saldıran bir şah bul.",
+    "explicacion": "Qa4+ çaprazdan şah çeker ve dördüncü yataydan kaleye saldırır. Şah kaçar ve vezir kaleyi alır.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "Açmaz",
+  "resumen": "Hareket edemeyen taş",
+  "intro": "Bir taş, oynarsa arkasındaki daha değerli bir taşı açıkta bırakacağı için hareket edemiyorsa **açmazdadır**. Arkada şah varsa açmaz **mutlaktır**: o taşı oynamak kurallara aykırıdır.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Siyah atı şahına karşı açmaza al.",
+    "explicacion": "Bb5: c6'daki at oynayamaz, yoksa şahı şah altında kalır.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "d2'deki at açmazda… kendi vezirine karşı! Bundan yararlan ve malzeme kazan.",
+    "explicacion": "Kale atı alır: Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "Şiş",
+  "resumen": "Tersine açmaz",
+  "intro": "**Şiş**te önce daha değerli taşa saldırılır; o kaçınca arkasındaki taş açığa çıkar.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Fille öyle bir şah çek ki şah kaçınca kaleyi alabilesin.",
+    "explicacion": "Bb2+: şah çaprazdan çekilir ve fil g7'deki kaleyi alır.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "Arka yatay matı",
+  "resumen": "Piyonlar kendi şahını hapsedince",
+  "intro": "Şah rok yapmışsa ve önündeki piyonlar yerinde duruyorsa, hiçbir «pencere» (kaçış karesi) yoksa, son yataydaki bir kale veya vezir **arka yatay matı** yapabilir. Bu yüzden bazen rok tarafındaki bir piyonu (h3 veya h6) zamanında oynamak iyidir.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Arka yatay matı yap.",
+    "explicacion": "Rd8 mattır: şahın hiç boş karesi yok.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "Açarak saldırı",
+  "resumen": "Bir taşı oynatıp başka bir taşa saldırtmak",
+  "intro": "**Açarak saldırıda** bir taş yoldan çekilir ve arkasındaki başka bir taşın saldırmasını sağlar. Çekilen taş da bir şeye saldırıyorsa, rakip iki tehdide birden karşı koyamaz. Arkadaki taş şah çekiyorsa buna **açarak şah** denir.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "At, kalenin sütununu kapatıyor. Onu açarak şahla oynat… bir şey alarak!",
+    "explicacion": "Nxc5+: kale şah çeker ve at veziri almıştır.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "Boğmaca mat",
+  "resumen": "At, kendi taşlarıyla sıkışmış şahı mat eder",
+  "intro": "**Boğmaca mat**, rakip şah kendi taşlarıyla çevrili olup hareket edemediğinde bir atın yaptığı mattır.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Atla mat et.",
+    "explicacion": "Nf7 mattır: şah kendi kalesi ve piyonlarıyla çevrili.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Geçer piyonlar",
+  "resumen": "Önünde rakibi olmayan piyon altın değerindedir",
+  "intro": "**Geçer piyonun** önünde ve yan sütunlarında rakip piyon yoktur: taşlar dışında onu ilerlemekten hiçbir şey alıkoyamaz. Oyun sonlarında çoğu zaman oyunu belirler. Kural: «geçer piyonlar ilerlemelidir».",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "Bu klasik bir konum: üç piyona karşı üç piyonla bir kırılmayla **geçer piyon yaratabilirsin**. Başla.",
+    "explicacion": "b6! axb6 olursa c6! ve bxc6'dan sonra a6 terfi eder. cxb6 olursa a6! ve bxa6'dan sonra c6 terfi eder.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Açık sütunlarda kaleler",
+  "resumen": "Kaleler nereye konmalı",
+  "intro": "**Açık sütunda** piyon yoktur. Kaleler orada daha güçlüdür çünkü rakip kampa, özellikle **yedinci yataya**, girebilirler. Kalelerini rakibinden önce açık sütunlara yerleştir.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "d ve e sütunları açık. Bir kaleyi bunlardan birine götür.",
+    "explicacion": "Açık sütunlardaki kaleler daha çok kare kontrol eder ve yedinci yataya girmeyi tehdit eder.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "İyi fil ve kötü fil",
+  "resumen": "Fillerinin kalitesini piyonlar belirler",
+  "intro": "Kendi piyonlarının çoğu filinle aynı renkteki karelerdeyse ve çaprazlarını kapatıyorsa fil **kötüdür**. Çaprazları açıksa fil **iyidir**. Pratik fikir: piyonlarını filinin renginin tersi renkteki karelere koy.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "d3'teki beyaz fil açık karelerde gider ve a4, b5, c4 ve e4'teki beyaz piyonlar da açık karelerde: çaprazlarını kapatıyorlar. Bu bir **kötü fil**. d6'daki siyah filin durumu da aynı; piyonları koyu karelerde (a5, b6, c5 ve e5).",
+    "explicacion": "Plan yaparken değişimlerden sonra hangi filin kalacağını düşün."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "Kare kuralı",
+  "resumen": "Şah piyonu durdurmaya yetişir mi?",
+  "intro": "Bir şahın geçer piyonu yakalayıp yakalayamayacağını anlamak için piyondan terfi karesine kadar bir **kare** hayal et. Şah karenin içindeyse (ya da kendi hamlesinde içine girebiliyorsa) piyonu yakalar.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Sıra siyahta. Piyonun karesine girip onu yakalamak için şahı oynat.",
+    "explicacion": "a4 piyonunun karesi a4'ten e8'e kadardır. Ke5 veya Ke4 içine girer ve şah zamanında yetişir.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "Muhalefet",
+  "resumen": "Piyon oyun sonlarının anahtarı",
+  "intro": "İki şah aynı sütunda (veya yatayda) aralarında bir kare olacak şekilde duruyorsa **muhalefettedir**. Hamle sırası **olmayan** taraf «muhalefeti elinde tutar»: diğer şah yol vermek zorundadır. Şah ve piyona karşı şah oyun sonlarında muhalefet çoğu zaman galibiyet ile beraberlik arasındaki farkı belirler.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "Beyaz şah altıncı yatayda, piyonunun önünde: bu konum her zaman kazanır. Piyon ilerleyebilsin diye şahı yana götür.",
+    "explicacion": "Kd6 veya Kf6: şah piyona yol açar ve terfiye kadar ona eşlik eder.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "Şahlar uzak muhalefette (aynı sütunda, aralarında tek sayıda kare var) ve sıra siyahta: geri çekilmek zorunda. Herhangi bir şah hamlesi yap.",
+    "explicacion": "Hamle sırası olmayan taraf muhalefeti elinde tutar. Artık beyaz şah piyonunun önüne ilerleyebilecek.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "Philidor savunması",
+  "resumen": "Kale ve piyona karşı kaleyle nasıl berabere kalınır",
+  "intro": "**Kale ve piyona karşı kale** oyun sonlarında savunan taraf Philidor konumuyla berabere kalabilir: şah piyonun önünde, kale **üçüncü yatayda** (siyah için altıncı) durur ve rakip şahın ilerlemesini engeller. Piyon o yataya ilerleyince kale geriye gider ve uzaktan şah çeker.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Sıra siyahta. Beyaz şahın ilerlemesini engellemek için kaleyi altıncı yataya koy.",
+    "explicacion": "Ra6: piyon e6'ya ilerlerse kale birinci yataya gider ve arkadan şah çeker.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]

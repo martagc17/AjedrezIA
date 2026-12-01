@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "Das Brett und die Figuren",
+  "resumen": "Felder, Linien, Reihen und die Grundstellung",
+  "intro": "Schach wird auf einem Brett mit **64 Feldern** gespielt, hellen und dunklen. Die senkrechten Linien werden mit Buchstaben (von **a** bis **h**) bezeichnet, die waagerechten Reihen mit Zahlen (von **1** bis **8**). So hat jedes Feld einen Namen: **e4**, **d5**, **a1** …\n\nJeder Spieler beginnt mit 16 Figuren: 8 Bauern, 2 Türme, 2 Springer, 2 Läufer, eine Dame und ein König. Ziel ist es, den gegnerischen König **schachmatt** zu setzen.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Das ist die Grundstellung. Das Eckfeld unten rechts (h1) ist immer **hell**. Die Dame beginnt auf einem Feld ihrer Farbe: die weiße Dame auf d1 (hell), die schwarze auf d8 (dunkel).",
+    "explicacion": "Merke: „Die Dame steht auf ihrer Farbe.“ Weiß zieht immer zuerst."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Weiß beginnt. Ziehe den Königsbauern zwei Felder vor: von **e2** nach **e4**.",
+    "explicacion": "Sehr gut. Von seinem Ausgangsfeld kann ein Bauer ein oder zwei Felder vorrücken. 1.e4 ist einer der beliebtesten ersten Züge, weil er das Zentrum besetzt und Dame und Läufer den Weg öffnet.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "Der Turm",
+  "resumen": "Zieht geradeaus, auf Reihen und Linien",
+  "intro": "Der **Turm** zieht geradeaus beliebig viele Felder entlang seiner Reihe oder Linie, solange keine Figur im Weg steht. Er schlägt, indem er das Feld der gegnerischen Figur besetzt. Er ist etwa **5 Bauern** wert.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "Der weiße Turm kann die d-Linie hinaufziehen. Schlage den schwarzen Springer.",
+    "explicacion": "Der Turm ist die ganze Linie in einem Zug entlanggefahren. Türme sind auf offenen Linien (ohne Bauern) sehr stark.",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "Der schwarze Bauer will auf a1 umwandeln. Stell den Turm vor ihn: zieh ihn über die erste Reihe nach **a1**.",
+    "explicacion": "Der Turm blockiert das Umwandlungsfeld und greift zudem den Bauern an, der nicht mehr vorrücken kann.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "Der Läufer",
+  "resumen": "Zieht diagonal und wechselt nie die Farbe",
+  "intro": "Der **Läufer** zieht diagonal beliebig viele Felder. Jeder Spieler hat einen hellfeldrigen und einen dunkelfeldrigen Läufer, und sie wechseln nie die Farbe. Er ist etwa **3 Bauern** wert.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Schlage den schwarzen Turm mit dem Läufer.",
+    "explicacion": "Der Läufer hat das Brett über die Diagonale c1-h6 durchquert. Du hast einen Turm (5) mit einem Läufer (3) gewonnen!",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "Beide Läufer laufen auf dunklen Feldern, also können sie sich begegnen. Zieh deinen Läufer nach **d4** auf die lange Diagonale, um den schwarzen Läufer anzugreifen.",
+    "explicacion": "Von d4 aus greift dein Läufer den auf c3 an. Beachte: Ein hellfeldriger Läufer könnte ihn nie angreifen, weil sie nicht dieselben Felder betreten.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "Die Dame",
+  "resumen": "Die stärkste Figur: Turm und Läufer zugleich",
+  "intro": "Die **Dame** vereint die Züge von Turm und Läufer: geradeaus und diagonal, beliebig weit. Nach dem König ist sie die wertvollste Figur (etwa **9 Bauern**). Pass auf sie auf: Wenn du sie zu früh herausbringst, greift der Gegner sie mit Tempogewinn an.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Schlage den Springer mit der Dame.",
+    "explicacion": "Die Dame ist wie ein Turm die c-Linie hinaufgezogen.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Jetzt schlage den Turm: diesmal diagonal … oder nicht? Schau genau hin: Der Turm steht auf b2, genau auf der Diagonale der Dame.",
+    "explicacion": "Die Dame hat diagonal geschlagen, wie ein Läufer.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "Der Springer",
+  "resumen": "Springt in „L“-Form",
+  "intro": "Der **Springer** zieht in **L**-Form: zwei Felder in eine Richtung und eines im rechten Winkel. Er ist die einzige Figur, die über andere **springt**. Er ist etwa **3 Bauern** wert. Ein Springer im Zentrum kontrolliert bis zu 8 Felder, in einer Ecke nur 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Schlage den Bauern mit dem Springer.",
+    "explicacion": "Von b1 nach c3: zwei Felder nach oben und eines nach rechts.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "In der Grundstellung ist der Springer die einzige Figur (außer den Bauern), die ziehen kann. Entwickle den Königsspringer nach **f3**.",
+    "explicacion": "Springer werden früh zum Zentrum hin entwickelt: „Springer am Rand bringt Kummer und Schand“.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "Der König",
+  "resumen": "Ein Feld in jede Richtung",
+  "intro": "Der **König** zieht ein Feld in jede Richtung. Er darf nie auf ein vom Gegner angegriffenes Feld ziehen. Wird der König angegriffen, steht er im **Schach**, und man muss das Schach im nächsten Zug abwehren.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "Die schwarze Dame gibt deinem König Schach. Aber sie steht allein, ungedeckt: Schlag sie mit dem König!",
+    "explicacion": "Auch der König kann schlagen – aber nur, wenn die Figur nicht gedeckt ist.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "Der Bauer und die Umwandlung",
+  "resumen": "Zieht geradeaus, schlägt diagonal und kann umwandeln",
+  "intro": "Der **Bauer** zieht ein Feld vorwärts (oder zwei von seinem Ausgangsfeld), **schlägt aber diagonal**. Er zieht nie zurück. Erreicht er die letzte Reihe, **wandelt er um**: Er wird zu Dame, Turm, Läufer oder Springer (fast immer zur Dame).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Schlage den schwarzen Bauern mit deinem Bauern.",
+    "explicacion": "Bauern schlagen diagonal nach vorn.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Dein Bauer ist einen Schritt von der letzten Reihe entfernt. Wandle ihn in eine Dame um!",
+    "explicacion": "Eine neue Dame! Umwandeln ist ein häufiger Weg, Endspiele zu gewinnen.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Schach und Schachmatt",
+  "resumen": "Das Ziel des Spiels",
+  "intro": "**Schach** geben heißt, den König anzugreifen. Der Gegner muss das Schach abwehren: den König ziehen, den Angriff verstellen oder die schachgebende Figur schlagen. Geht nichts davon, ist es **Schachmatt** und die Partie ist zu Ende.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "Der schwarze König ist von seinen eigenen Bauern eingesperrt. Setze mit der Dame matt.",
+    "explicacion": "Qe8 ist matt: Der König kann nicht entkommen, weil seine Bauern ihn einsperren, nichts kann das Schach verstellen und nichts die Dame schlagen.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Noch ein Matt in einem Zug mit der Dame und der Hilfe deines Königs.",
+    "explicacion": "Qg8 ist matt: Der weiße König nimmt a7 und b7, und die Dame gibt Schach auf der achten Reihe.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "Die Rochade",
+  "resumen": "Den König in Sicherheit bringen und die Türme verbinden",
+  "intro": "Die **Rochade** ist ein besonderer Zug: Der König zieht zwei Felder in Richtung eines Turms und der Turm springt auf die andere Seite des Königs. Man berührt dabei zuerst den König. Sie ist nur erlaubt, wenn weder König noch dieser Turm gezogen haben, keine Figuren dazwischen stehen, der König nicht im Schach steht und keine angegriffenen Felder überquert.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Rochiere kurz: Zieh den König von e1 nach g1.",
+    "explicacion": "Die kurze Rochade (O-O) bringt den König hinter die Bauern in Sicherheit und den Turm Richtung Zentrum.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "En passant",
+  "resumen": "Eine besondere Bauernregel",
+  "intro": "Zieht ein Bauer **zwei Felder** vor und landet direkt neben einem gegnerischen Bauern, darf dieser ihn **so schlagen, als wäre er nur ein Feld vorgerückt**. Das geht nur im unmittelbar folgenden Zug.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Schwarz hat gerade d7-d5 gespielt. Schlage en passant mit deinem e5-Bauern.",
+    "explicacion": "Dein Bauer landet auf d6 und der schwarze Bauer auf d5 verschwindet.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Remis und Patt",
+  "resumen": "Wann die Partie unentschieden endet",
+  "intro": "Eine Partie endet **remis**, wenn: ein Spieler keinen legalen Zug hat, aber nicht im Schach steht (**Patt**), dieselbe Stellung dreimal vorkommt, 50 Züge ohne Schlagen oder Bauernzug vergehen, nicht genug Material zum Mattsetzen bleibt oder beide sich einigen.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "Schwarz ist am Zug … hat aber keinen legalen Zug, und der König steht nicht im Schach. Das ist **Patt**: remis, obwohl Weiß eine Dame mehr hat.",
+    "explicacion": "Pass auf, den Gegner nicht patt zu setzen, wenn du gewinnst!"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "Mit der Dame musst du mattsetzen, aber Vorsicht: Ein Zug setzt den König patt. Finde das **Matt**.",
+    "explicacion": "Qe8, Qf8 oder Qg7 sind unter anderem matt. Hättest du Qf7 gespielt, hätte der schwarze König keinen Zug: Patt und remis.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "Der Wert der Figuren",
+  "resumen": "Wie viel jede Figur wert ist und wie man gut tauscht",
+  "intro": "Um zu entscheiden, ob ein Tausch gut für dich ist, zähle: **Bauer 1**, **Springer 3**, **Läufer 3**, **Turm 5**, **Dame 9**. Der König ist unbezahlbar: Verlierst du ihn, verlierst du die Partie. Eine Figur gegen eine wertvollere zu tauschen heißt **Material gewinnen**.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Dein Springer kann zwei Dinge schlagen. Wähle das Schlagen, das am meisten gewinnt.",
+    "explicacion": "Die Dame (9) zu schlagen ist viel besser als den Bauern (1).",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Der schwarze Läufer steht auf g4 und dein f3-Bauer greift ihn an. Gewinne eine Figur!",
+    "explicacion": "Ein Bauer (1) schlägt einen Läufer (3). Achte immer darauf, welche gegnerischen Figuren angegriffen und ungedeckt sind.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Matt mit Dame und König",
+  "resumen": "Das erste Grundmatt, das du beherrschen solltest",
+  "intro": "Mit **Dame und König** gegen König gewinnt man nur durch Matt. Die Methode: Sperre mit der Dame den gegnerischen König auf immer kleinerem Raum ein (einen Springersprung von ihm entfernt), ohne unnötige Schachs. Steht er am Rand, bring deinen König heran und setze matt. Und Vorsicht vor dem Patt!",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "Der schwarze König steht am Rand und dein König nimmt ihm die Felder davor. Setze matt.",
+    "explicacion": "Die Dame kontrolliert die ganze achte Reihe und der weiße König deckt e7, f7 und g7.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Jetzt steht der schwarze König in der Ecke. Matt in einem Zug.",
+    "explicacion": "Es gibt mehrere Matts: Qa2, Qb2 (von deinem König gedeckt) oder Qg1. Vorsicht bei Qc2!: Der schwarze König hätte keinen Zug und es wäre Patt.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Matt mit Turm und König",
+  "resumen": "Der Turm braucht die Hilfe seines Königs",
+  "intro": "Auch mit **Turm und König** kann man mattsetzen, aber man muss den gegnerischen König an den Rand treiben. Der eigene König stellt sich dem gegnerischen gegenüber (in **Opposition**) und der Turm gibt Schach auf der Randreihe.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "Die Könige stehen sich gegenüber. Setze mit dem Turm matt.",
+    "explicacion": "Rh8: Der Turm deckt die achte Reihe und dein König die Fluchtfelder.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "Wieder stehen sich die Könige gegenüber. Matt in einem Zug.",
+    "explicacion": "Ra8 ist matt.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "Mit zwei Türmen ist es noch leichter: Einer schneidet den Weg ab und der andere setzt matt. Finde es.",
+    "explicacion": "Das ist das „Treppenmatt“: ein Turm auf der siebten Reihe und der andere setzt auf der achten matt.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Eröffnungsgrundsätze",
+  "resumen": "Zentrum, Entwicklung und Rochade",
+  "intro": "Folge in den ersten Zügen drei Ideen:\n\n1. **Kontrolliere das Zentrum** (e4, d4, e5, d5) mit Bauern und Figuren.\n2. **Entwickle** Springer und Läufer Richtung Zentrum, bevor du eine Figur zweimal ziehst.\n3. **Rochiere** früh, um den König zu schützen und die Türme zu verbinden.\n\nBring die Dame nicht zu früh heraus und ziehe nicht unnötig viele Bauern.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Spiele einen guten ersten Zug, der mit einem Bauern das Zentrum besetzt.",
+    "explicacion": "Gut! Das Zentrum zu besetzen gibt deinen Figuren Raum.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "Entwickle nach 1.e4 e5 einen Springer zum Zentrum hin (und greif dabei möglichst etwas an).",
+    "explicacion": "Nf3 entwickelt und greift außerdem den e5-Bauern an.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "Du hast Springer und Läufer des Königsflügels schon entwickelt. Bring deinen König in Sicherheit.",
+    "explicacion": "Früh zu rochieren ist eine der besten Gewohnheiten, die du haben kannst.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "Das Schäfermatt",
+  "resumen": "Die berühmteste Falle (und wie man sie vermeidet)",
+  "intro": "Das **Schäfermatt** zielt auf das Feld **f7** (oder f2), das anfangs schwächste, weil nur der König es deckt. Dame und Läufer verbünden sich dagegen. Es ist leicht zu vermeiden, wenn man es kennt.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Schwarz hat mit 3…Nf6 nicht aufgepasst. Setze in einem Zug matt.",
+    "explicacion": "Qxf7 ist matt: Der Läufer auf c4 deckt die Dame und der König hat keinen Ausweg.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Jetzt spielst du Schwarz. Dame und Läufer drohen Matt auf f7. Verteidige dich.",
+    "explicacion": "g6 verstellt die Diagonale und greift die Dame an; auch Qe7 oder Qf6 decken f7.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "Der Doppelangriff (Gabel)",
+  "resumen": "Zwei Figuren gleichzeitig angreifen",
+  "intro": "Ein **Doppelangriff** bedroht zwei Figuren zugleich: Der Gegner kann nur eine retten. Der Springer ist der König der Gabeln, aber jede Figur (sogar ein Bauer) kann sie spielen. Am besten sind die mit **Schach**, weil der König ziehen muss.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Finde die Springergabel, die König und Turm gleichzeitig angreift.",
+    "explicacion": "Nc7+ greift König und Turm an. Der König muss ziehen und der Springer schlägt den Turm.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Jetzt mit der Dame: Finde ein Schach, das auch den schwarzen Turm angreift.",
+    "explicacion": "Qa4+ gibt Schach über die Diagonale und greift den Turm auf der vierten Reihe an. Der König weicht aus und die Dame schlägt den Turm.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "Die Fesselung",
+  "resumen": "Eine Figur, die nicht ziehen kann",
+  "intro": "Eine Figur ist **gefesselt**, wenn sie nicht ziehen kann, weil sie sonst eine wertvollere Figur hinter sich preisgeben würde. Steht dahinter der König, ist die Fesselung **absolut**: Der Zug wäre regelwidrig.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Fessle den schwarzen Springer an seinen König.",
+    "explicacion": "Bb5: Der Springer auf c6 kann nicht ziehen, weil er den König im Schach ließe.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "Der Springer auf d2 ist gefesselt … an seine eigene Dame! Nutze das und gewinne Material.",
+    "explicacion": "Der Turm schlägt den Springer: Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "Der Spieß",
+  "resumen": "Die umgekehrte Fesselung",
+  "intro": "Beim **Spieß** greift man zuerst die wertvollere Figur an; weicht sie aus, ist die Figur dahinter ungeschützt.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Gib mit dem Läufer so Schach, dass du den Turm schlagen kannst, wenn der König ausweicht.",
+    "explicacion": "Bb2+: Der König verlässt die Diagonale und der Läufer schlägt den Turm auf g7.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "Das Grundreihenmatt",
+  "resumen": "Wenn die Bauern ihren eigenen König einsperren",
+  "intro": "Hat der König rochiert und stehen seine Bauern noch unverändert ohne „Luftloch“ (ein Fluchtfeld), kann ein Turm oder eine Dame auf der Grundreihe ein **Grundreihenmatt** setzen. Deshalb lohnt es sich manchmal, rechtzeitig einen Rochadebauern zu ziehen (h3 oder h6).",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Setze Grundreihenmatt.",
+    "explicacion": "Rd8 ist matt: Der König hat kein freies Feld.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "Der Abzugsangriff",
+  "resumen": "Eine Figur ziehen, damit eine andere angreift",
+  "intro": "Beim **Abzugsangriff** zieht eine Figur weg und lässt eine dahinter stehende angreifen. Greift die wegziehende Figur auch etwas an, kann der Gegner nicht beide Drohungen abwehren. Gibt die hintere Figur Schach, nennt man das **Abzugsschach**.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "Der Springer verstellt die Linie deines Turms. Zieh ihn mit Abzugsschach … und schlag dabei etwas!",
+    "explicacion": "Nxc5+: Der Turm gibt Schach und der Springer hat die Dame geschlagen.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "Das erstickte Matt",
+  "resumen": "Der Springer setzt einen von eigenen Figuren eingeschlossenen König matt",
+  "intro": "Das **erstickte Matt** setzt ein Springer, wenn der gegnerische König von seinen eigenen Figuren umgeben ist und nicht ziehen kann.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Setze mit dem Springer matt.",
+    "explicacion": "Nf7 ist matt: Der König ist von seinem Turm und seinen Bauern umgeben.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Freibauern",
+  "resumen": "Ein Bauer ohne Gegner vor sich ist Gold wert",
+  "intro": "Ein **Freibauer** hat keine gegnerischen Bauern vor sich und auch nicht auf den Nachbarlinien: Nur Figuren können ihn aufhalten. Im Endspiel entscheidet er oft die Partie. Regel: „Freibauern müssen laufen.“",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "Eine klassische Stellung: Mit drei Bauern gegen drei kannst du durch einen Durchbruch **einen Freibauern schaffen**. Fang an.",
+    "explicacion": "b6! Nach axb6 folgt c6! und nach bxc6 wandelt a6 um. Nach cxb6 folgt a6! und nach bxa6 wandelt c6 um.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Türme auf offenen Linien",
+  "resumen": "Wohin die Türme gehören",
+  "intro": "Eine **offene Linie** hat keine Bauern. Türme sind dort stärker, weil sie ins gegnerische Lager eindringen können, vor allem auf die **siebte Reihe**. Stell deine Türme vor deinem Gegner auf die offenen Linien.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "Die d- und die e-Linie sind offen. Bring einen Turm auf eine davon.",
+    "explicacion": "Türme auf offenen Linien kontrollieren mehr Felder und drohen auf die siebte Reihe einzudringen.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "Guter und schlechter Läufer",
+  "resumen": "Die Bauern bestimmen die Qualität deiner Läufer",
+  "intro": "Ein Läufer ist **schlecht**, wenn viele eigene Bauern auf Feldern seiner Farbe stehen: Sie verstellen seine Diagonalen. Er ist **gut**, wenn seine Diagonalen frei sind. Praktische Idee: Stell deine Bauern auf Felder der anderen Farbe als dein Läufer.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "Der weiße Läufer auf d3 läuft auf hellen Feldern, und auch die weißen Bauern auf a4, b5, c4 und e4 stehen auf hellen Feldern: Sie verstellen seine Diagonalen. Das ist ein **schlechter Läufer**. Dem schwarzen Läufer auf d6 geht es mit seinen Bauern auf dunklen Feldern (a5, b6, c5 und e5) genauso.",
+    "explicacion": "Wenn du planst, denke daran, welcher Läufer dir nach den Abtauschen bleibt."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "Die Quadratregel",
+  "resumen": "Erreicht der König den Bauern rechtzeitig?",
+  "intro": "Um zu wissen, ob ein König einen Freibauern einholt, stell dir ein **Quadrat** vom Bauern bis zum Umwandlungsfeld vor. Steht der König im Quadrat (oder kann er mit seinem Zug hineingehen), holt er den Bauern ein.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Schwarz ist am Zug. Zieh den König ins Quadrat des Bauern, um ihn einzuholen.",
+    "explicacion": "Das Quadrat des Bauern auf a4 reicht von a4 bis e8. Ke5 oder Ke4 betreten es und der König kommt rechtzeitig.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "Die Opposition",
+  "resumen": "Der Schlüssel zu Bauernendspielen",
+  "intro": "Zwei Könige stehen in **Opposition**, wenn sie auf derselben Linie (oder Reihe) mit einem Feld dazwischen stehen. Wer **nicht** ziehen muss, „hat die Opposition“: Der andere König muss ausweichen. In Endspielen König und Bauer gegen König entscheidet die Opposition oft zwischen Gewinn und Remis.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "Der weiße König steht auf der sechsten Reihe vor seinem Bauern: Diese Stellung gewinnt immer. Zieh den König zur Seite, damit der Bauer vorrücken kann.",
+    "explicacion": "Kd6 oder Kf6: Der König macht dem Bauern Platz und begleitet ihn bis zur Umwandlung.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "Die Könige stehen in Fernopposition (auf derselben Linie, mit einer ungeraden Zahl von Feldern dazwischen) und Schwarz ist am Zug: Es muss Boden preisgeben. Mach einen beliebigen Königszug.",
+    "explicacion": "Wer nicht ziehen muss, hat die Opposition. Jetzt kann der weiße König vor seinem Bauern vorrücken.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "Die Philidor-Verteidigung",
+  "resumen": "Wie man mit Turm gegen Turm und Bauer remis hält",
+  "intro": "In Endspielen **Turm und Bauer gegen Turm** kann der Verteidiger mit der Philidor-Stellung remis halten: der König vor dem Bauern und der Turm auf der **dritten Reihe** (der sechsten für Schwarz), um den gegnerischen König am Vorrücken zu hindern. Rückt der Bauer auf diese Reihe vor, geht der Turm nach hinten und gibt Schachs aus der Ferne.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Schwarz ist am Zug. Stell den Turm auf die sechste Reihe, damit der weiße König nicht vorrücken kann.",
+    "explicacion": "Ra6: Rückt der Bauer nach e6 vor, geht der Turm auf die erste Reihe und gibt Schachs von hinten.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]

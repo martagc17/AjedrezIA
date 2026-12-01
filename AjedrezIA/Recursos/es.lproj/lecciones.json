@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "El tablero y las piezas",
+  "resumen": "Casillas, columnas, filas y la posición inicial",
+  "intro": "El ajedrez se juega en un tablero de **64 casillas**, claras y oscuras. Las columnas se nombran con letras (de la **a** a la **h**) y las filas con números (del **1** al **8**). Así, cada casilla tiene un nombre: **e4**, **d5**, **a1**…\n\nCada jugador empieza con 16 piezas: 8 peones, 2 torres, 2 caballos, 2 alfiles, una dama y un rey. El objetivo es dar **jaque mate** al rey contrario.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Esta es la posición inicial. La casilla de la esquina inferior derecha (h1) siempre es **clara**. La dama empieza en la casilla de su color: la dama blanca en d1 (clara) y la negra en d8 (oscura).",
+    "explicacion": "Recuerda: «dama en su color». Las blancas siempre mueven primero."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Las blancas empiezan. Mueve el peón del rey dos casillas hacia delante: de **e2** a **e4**.",
+    "explicacion": "Muy bien. Desde su posición inicial, un peón puede avanzar una o dos casillas. 1.e4 es una de las primeras jugadas más populares porque ocupa el centro y abre camino a la dama y al alfil.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "La torre",
+  "resumen": "Se mueve en línea recta, por filas y columnas",
+  "intro": "La **torre** se mueve en línea recta tantas casillas como quiera, por su fila o por su columna, siempre que no haya piezas en medio. Captura ocupando la casilla de la pieza rival. Vale unos **5 peones**.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "La torre blanca puede subir por la columna d. Captura el caballo negro.",
+    "explicacion": "La torre ha recorrido toda la columna de un tirón. Las torres son muy fuertes en columnas abiertas (sin peones).",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "El peón negro quiere coronar en a1. Ponle la torre delante: llévala por la primera fila hasta **a1**.",
+    "explicacion": "La torre bloquea la casilla de coronación y además ataca al peón, que ya no puede avanzar.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "El alfil",
+  "resumen": "Se mueve en diagonal y nunca cambia de color",
+  "intro": "El **alfil** se mueve en diagonal tantas casillas como quiera. Cada jugador tiene un alfil de casillas claras y otro de casillas oscuras, y nunca cambian de color. Vale unos **3 peones**.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Captura la torre negra con el alfil.",
+    "explicacion": "El alfil ha cruzado el tablero por la diagonal c1-h6. ¡Has ganado una torre (5) con un alfil (3)!",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "Los dos alfiles van por casillas oscuras, así que pueden encontrarse. Lleva tu alfil a **d4**, en la gran diagonal, para atacar al alfil negro.",
+    "explicacion": "Desde d4 tu alfil ataca al de c3. Fíjate: un alfil de casillas claras nunca podría atacarlo, porque no pisa las mismas casillas.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "La dama",
+  "resumen": "La pieza más poderosa: torre y alfil a la vez",
+  "intro": "La **dama** combina los movimientos de la torre y del alfil: en línea recta y en diagonal, tantas casillas como quiera. Es la pieza más valiosa después del rey (unos **9 peones**). Cuídala: si la sacas demasiado pronto, el rival la atacará ganando tiempo.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Captura el caballo con la dama.",
+    "explicacion": "La dama subió por la columna c como una torre.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Ahora captura la torre: esta vez en diagonal… ¿o no? Fíjate bien: la torre está en b2, justo en la diagonal de la dama.",
+    "explicacion": "La dama capturó en diagonal, como un alfil.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "El caballo",
+  "resumen": "Salta en forma de «L»",
+  "intro": "El **caballo** se mueve en forma de **L**: dos casillas en una dirección y una en perpendicular. Es la única pieza que **salta** por encima de las demás. Vale unos **3 peones**. Un caballo en el centro controla hasta 8 casillas; en una esquina, solo 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Captura el peón con el caballo.",
+    "explicacion": "Del b1 al c3: dos casillas hacia arriba y una a la derecha.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "En la posición inicial, el caballo es la única pieza (además de los peones) que puede moverse. Saca el caballo del rey a **f3**.",
+    "explicacion": "Los caballos se desarrollan pronto hacia el centro: «caballo en el borde, caballo que se pierde».",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "El rey",
+  "resumen": "Una casilla en cualquier dirección",
+  "intro": "El **rey** se mueve una casilla en cualquier dirección. Nunca puede ir a una casilla atacada por el rival. Si el rey está atacado, está en **jaque**, y hay que salir del jaque en la jugada siguiente.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "La dama negra da jaque a tu rey. Pero está sola, sin defensa: ¡captúrala con el rey!",
+    "explicacion": "El rey también captura. Solo puede hacerlo si la pieza no está defendida.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "El peón y la coronación",
+  "resumen": "Avanza recto, captura en diagonal y puede coronar",
+  "intro": "El **peón** avanza una casilla hacia delante (o dos desde su casilla inicial), pero **captura en diagonal**. Nunca retrocede. Si llega a la última fila, **corona**: se convierte en dama, torre, alfil o caballo (casi siempre, dama).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Captura el peón negro con tu peón.",
+    "explicacion": "Los peones capturan en diagonal hacia delante.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Tu peón está a un paso de la última fila. ¡Corónalo en dama!",
+    "explicacion": "¡Nueva dama! Coronar es una forma habitual de ganar los finales.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Jaque y jaque mate",
+  "resumen": "El objetivo del juego",
+  "intro": "Dar **jaque** es atacar al rey. El rival debe salir del jaque: moviendo el rey, tapando el ataque o capturando la pieza que da jaque. Si no puede hacer ninguna de las tres cosas, es **jaque mate** y la partida termina.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "El rey negro está encerrado por sus propios peones. Da jaque mate con la dama.",
+    "explicacion": "Qe8 es mate: el rey no puede escapar porque sus peones le tapan, nadie puede tapar el jaque y nadie puede capturar la dama.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Otro mate en una jugada con la dama y la ayuda de tu rey.",
+    "explicacion": "Qg8 es mate: el rey blanco quita las casillas a7 y b7, y la dama da jaque por la octava fila.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "El enroque",
+  "resumen": "Poner el rey a salvo y conectar las torres",
+  "intro": "El **enroque** es una jugada especial: el rey se mueve dos casillas hacia una torre y la torre salta al otro lado del rey. Se mueve tocando primero el rey. Solo se puede si ni el rey ni esa torre se han movido, no hay piezas en medio, el rey no está en jaque y no pasa por casillas atacadas.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Enroca en corto: mueve el rey de e1 a g1.",
+    "explicacion": "El enroque corto (O-O) deja el rey protegido detrás de los peones y saca la torre al centro.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "La captura al paso",
+  "resumen": "Una regla especial de los peones",
+  "intro": "Si un peón avanza **dos casillas** y queda justo al lado de un peón rival, ese peón puede capturarlo **como si hubiera avanzado solo una**. Solo se puede hacer en la jugada inmediatamente siguiente.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Las negras acaban de jugar d7-d5. Captura al paso con tu peón de e5.",
+    "explicacion": "Tu peón termina en d6 y el peón negro de d5 desaparece.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Tablas y rey ahogado",
+  "resumen": "Cuándo la partida acaba en empate",
+  "intro": "Una partida termina en **tablas** (empate) si: un jugador no tiene jugadas legales pero no está en jaque (**rey ahogado**), se repite tres veces la misma posición, pasan 50 jugadas sin capturas ni movimientos de peón, no queda material para dar mate o ambos jugadores lo acuerdan.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "Juegan las negras… pero no tienen ninguna jugada legal y su rey no está en jaque. Es **rey ahogado**: tablas, aunque las blancas tengan una dama de ventaja.",
+    "explicacion": "¡Cuidado con ahogar al rival cuando vas ganando!"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "Con la dama tienes que dar mate, pero cuidado: hay una jugada que ahoga al rey. Encuentra el **mate**.",
+    "explicacion": "Qe8, Qf8 o Qg7 son mate, entre otras. Si hubieras jugado Qf7, el rey negro no tendría jugadas: rey ahogado y tablas.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "El valor de las piezas",
+  "resumen": "Cuánto vale cada pieza y cómo cambiar bien",
+  "intro": "Para decidir si un cambio te conviene, cuenta: **peón 1**, **caballo 3**, **alfil 3**, **torre 5**, **dama 9**. El rey no tiene precio: si lo pierdes, pierdes la partida. Cambiar una pieza por otra de más valor es **ganar material**.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Tu caballo puede capturar dos cosas. Elige la captura que más gana.",
+    "explicacion": "Capturar la dama (9) es mucho mejor que el peón (1).",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "El alfil negro está en g4 y tu peón de f3 lo ataca. ¡Gana una pieza!",
+    "explicacion": "Un peón (1) se come un alfil (3). Fíjate siempre en qué piezas del rival están atacadas y sin defensa.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Mate con dama y rey",
+  "resumen": "El primer mate básico que debes dominar",
+  "intro": "Con **dama y rey** contra rey solo se gana dando mate. El método: con la dama, encierra al rey rival en una zona cada vez más pequeña (a un salto de caballo de él), sin darle jaques inútiles. Cuando esté en el borde, acerca tu rey y da mate. ¡Y vigila no ahogarlo!",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "El rey negro está en el borde y tu rey le quita las casillas de delante. Da mate.",
+    "explicacion": "La dama controla toda la octava fila y el rey blanco cubre e7, f7 y g7.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Ahora el rey negro está en la esquina. Da mate en una.",
+    "explicacion": "Hay varios mates: Qa2, Qb2 (defendidas por tu rey) o Qg1. ¡Cuidado con Qc2!: el rey negro no tendría jugadas y sería rey ahogado.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Mate con torre y rey",
+  "resumen": "La torre necesita la ayuda de su rey",
+  "intro": "Con **torre y rey** también se puede dar mate, pero hay que llevar al rey rival al borde. El rey propio se coloca enfrente del rey rival (en **oposición**) y la torre da jaque por la fila del borde.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "Los reyes están enfrentados. Da mate con la torre.",
+    "explicacion": "Rh8: la torre cubre la octava fila y tu rey las casillas de escape.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "Otra vez los reyes enfrentados. Mate en una.",
+    "explicacion": "Ra8 es mate.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "Con dos torres es aún más fácil: una corta el paso y la otra da mate. Encuéntralo.",
+    "explicacion": "Es el «mate de la escalera»: una torre en la séptima fila y la otra da mate en la octava.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Principios de la apertura",
+  "resumen": "Centro, desarrollo y enroque",
+  "intro": "En las primeras jugadas sigue tres ideas:\n\n1. **Controla el centro** (e4, d4, e5, d5) con peones y piezas.\n2. **Desarrolla** los caballos y alfiles hacia el centro antes de mover dos veces la misma pieza.\n3. **Enroca** pronto para proteger al rey y conectar las torres.\n\nEvita sacar la dama demasiado pronto y no muevas muchos peones sin necesidad.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Haz una buena primera jugada que ocupe el centro con un peón.",
+    "explicacion": "¡Bien! Ocupar el centro da espacio a tus piezas.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "Después de 1.e4 e5, desarrolla un caballo hacia el centro (y si puede ser, atacando algo).",
+    "explicacion": "Nf3 desarrolla y además ataca el peón de e5.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "Ya has sacado el caballo y el alfil del flanco de rey. Pon tu rey a salvo.",
+    "explicacion": "Enrocar pronto es una de las mejores costumbres que puedes tener.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "El mate del pastor",
+  "resumen": "La trampa más famosa (y cómo evitarla)",
+  "intro": "El **mate del pastor** ataca la casilla **f7** (o f2), la más débil al principio porque solo la defiende el rey. La dama y el alfil se juntan contra ella. Es fácil de evitar si sabes que existe.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Las negras se han descuidado con 3…Nf6. Da mate en una jugada.",
+    "explicacion": "Qxf7 es mate: el alfil de c4 defiende la dama y el rey no tiene escapatoria.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Ahora juegas con negras. La dama y el alfil amenazan mate en f7. Defiéndete.",
+    "explicacion": "g6 tapa la diagonal y ataca a la dama; Qe7 o Qf6 también defienden f7.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "El ataque doble (horquilla)",
+  "resumen": "Atacar dos piezas a la vez",
+  "intro": "Un **ataque doble** amenaza dos piezas a la vez: el rival solo puede salvar una. El caballo es el rey de las horquillas, pero cualquier pieza (incluso un peón) puede hacerlas. Las mejores son las que dan **jaque**, porque obligan a mover el rey.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Busca la horquilla de caballo que ataca al rey y a la torre a la vez.",
+    "explicacion": "Nc7+ ataca el rey y la torre. El rey tiene que moverse y el caballo se come la torre.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Ahora con la dama: busca un jaque que ataque también a la torre negra.",
+    "explicacion": "Qa4+ da jaque por la diagonal y ataca la torre por la cuarta fila. El rey se aparta y la dama se come la torre.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "La clavada",
+  "resumen": "Una pieza que no se puede mover",
+  "intro": "Una pieza está **clavada** cuando no puede moverse porque dejaría al descubierto una pieza más valiosa detrás de ella. Si detrás está el rey, la clavada es **absoluta**: moverla sería ilegal.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Clava el caballo negro contra su rey.",
+    "explicacion": "Bb5: el caballo de c6 no puede moverse porque dejaría al rey en jaque.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "El caballo de d2 está clavado… ¡contra su propia dama! Aprovéchalo y gana material.",
+    "explicacion": "La torre captura el caballo: Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "La enfilada",
+  "resumen": "La clavada al revés",
+  "intro": "En la **enfilada** (o «pincho») se ataca primero a la pieza más valiosa; cuando se aparta, queda expuesta la que estaba detrás.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Da jaque con el alfil de modo que, cuando el rey se aparte, puedas comer la torre.",
+    "explicacion": "Bb2+: el rey se aparta de la diagonal y el alfil se come la torre de g7.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "El mate del pasillo",
+  "resumen": "Cuando los peones encierran a su propio rey",
+  "intro": "Si el rey está enrocado y sus peones siguen en su sitio sin que haya una «ventana» (un hueco para escapar), una torre o una dama en la última fila puede dar **mate del pasillo**. Por eso, a veces conviene mover un peón del enroque (h3 o h6) a tiempo.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Da mate del pasillo.",
+    "explicacion": "Rd8 es mate: el rey no tiene ninguna casilla libre.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "El ataque a la descubierta",
+  "resumen": "Mover una pieza para que ataque otra",
+  "intro": "En un **ataque a la descubierta** una pieza se aparta y deja atacar a otra que estaba detrás. Si la que se aparta también ataca algo, el rival no puede defenderse de las dos amenazas. Si la pieza de detrás da jaque, se llama **jaque a la descubierta**.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "El caballo tapa la columna de tu torre. Muévelo con jaque a la descubierta… ¡y comiendo algo!",
+    "explicacion": "Nxc5+: la torre da jaque y el caballo se ha comido la dama.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "El mate de la coz",
+  "resumen": "El caballo da mate a un rey ahogado por sus piezas",
+  "intro": "El **mate de la coz** (o mate ahogado) lo da un caballo cuando el rey rival está rodeado por sus propias piezas y no puede moverse.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Da mate con el caballo.",
+    "explicacion": "Nf7 es mate: el rey está rodeado por su torre y sus peones.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Peones pasados",
+  "resumen": "Un peón sin rivales delante vale oro",
+  "intro": "Un **peón pasado** no tiene peones rivales delante ni en las columnas de al lado: nada le impide avanzar salvo las piezas. En los finales suele decidir la partida. Regla: «los peones pasados deben avanzar».",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "Es una posición clásica: con tres peones contra tres puedes **crear un peón pasado** con una ruptura. Empieza.",
+    "explicacion": "b6! Si axb6, c6! y tras bxc6, a6 corona. Si cxb6, a6! y tras bxa6, c6 corona.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Torres en columnas abiertas",
+  "resumen": "Dónde poner las torres",
+  "intro": "Una **columna abierta** no tiene peones. Las torres son más fuertes en ellas porque pueden entrar en el campo rival, sobre todo en la **séptima fila**. Coloca tus torres en las columnas abiertas antes que tu rival.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "Las columnas d y e están abiertas. Lleva una torre a una de ellas.",
+    "explicacion": "Las torres en columnas abiertas controlan más casillas y amenazan entrar en la séptima.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "Alfil bueno y alfil malo",
+  "resumen": "Los peones deciden la calidad de tus alfiles",
+  "intro": "Un alfil es **malo** cuando muchos de tus propios peones están en casillas de su mismo color: le tapan las diagonales. Es **bueno** cuando sus diagonales están libres. Idea práctica: pon tus peones en casillas del color contrario al de tu alfil.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "El alfil blanco de d3 va por casillas claras, y los peones blancos de a4, b5, c4 y e4 también están en casillas claras: le tapan las diagonales. Es un **alfil malo**. Al alfil negro de d6 le pasa lo mismo con sus peones en casillas oscuras (a5, b6, c5 y e5).",
+    "explicacion": "Cuando planifiques, piensa qué alfil te quedará después de los cambios."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "La regla del cuadrado",
+  "resumen": "¿Llega el rey a tiempo de parar el peón?",
+  "intro": "Para saber si un rey alcanza a un peón pasado, imagina un **cuadrado** desde el peón hasta la casilla de coronación. Si el rey está dentro del cuadrado (o puede entrar en su jugada), alcanza al peón.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Juegan las negras. Mueve el rey para entrar en el cuadrado del peón y alcanzarlo.",
+    "explicacion": "El cuadrado del peón de a4 va de a4 a e8. Ke5 o Ke4 entran en él y el rey llegará a tiempo.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "La oposición",
+  "resumen": "La clave de los finales de peones",
+  "intro": "Dos reyes están en **oposición** cuando están en la misma columna (o fila) con una casilla entre ellos. Quien **no** tiene que mover «tiene la oposición»: el otro rey tiene que ceder el paso. En los finales de rey y peón contra rey, tener la oposición suele decidir entre ganar o hacer tablas.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "El rey blanco está en la sexta fila, delante de su peón: esta posición siempre gana. Lleva el rey a un lado para que el peón pueda avanzar.",
+    "explicacion": "Kd6 o Kf6: el rey abre paso al peón y lo escolta hasta la coronación.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "Los reyes están en oposición a distancia (en la misma columna, con un número impar de casillas entre ellos) y le toca mover a las negras: tendrán que ceder terreno. Haz cualquier jugada del rey.",
+    "explicacion": "Quien no tiene que mover tiene la oposición. Ahora el rey blanco podrá avanzar delante de su peón.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "La defensa de Philidor",
+  "resumen": "Cómo hacer tablas con torre contra torre y peón",
+  "intro": "En los finales de **torre y peón contra torre**, el defensor puede hacer tablas con la posición de Philidor: el rey delante del peón y la torre en la **tercera fila** (la sexta para las negras), impidiendo que el rey rival avance. Cuando el peón avanza a esa fila, la torre se va atrás y da jaques desde lejos.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Juegan las negras. Coloca la torre en la sexta fila para impedir que el rey blanco avance.",
+    "explicacion": "Ra6: si el peón avanza a e6, la torre irá a la primera fila y dará jaques por detrás.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]

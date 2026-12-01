@@ -1,0 +1,16 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+.DS_Store
+
+# Registros, capturas y scripts locales de compilación (con identificadores de dispositivos)
+logs/
+
+# Copias de seguridad
+*.tgz
+
+# Diario interno (identificadores de dispositivos)
+LEEME.md

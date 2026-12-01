@@ -1,0 +1,655 @@
+[
+ {
+  "id": "tablero",
+  "nivel": 1,
+  "titulo": "La scacchiera e i pezzi",
+  "resumen": "Case, colonne, traverse e posizione iniziale",
+  "intro": "Gli scacchi si giocano su una scacchiera di **64 case**, chiare e scure. Le colonne si indicano con lettere (dalla **a** alla **h**) e le traverse con numeri (dall'**1** all'**8**). Così ogni casa ha un nome: **e4**, **d5**, **a1**…\n\nOgni giocatore inizia con 16 pezzi: 8 pedoni, 2 torri, 2 cavalli, 2 alfieri, una donna e un re. L'obiettivo è dare **scacco matto** al re avversario.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Questa è la posizione iniziale. La casa nell'angolo in basso a destra (h1) è sempre **chiara**. La donna parte dalla casa del suo colore: la donna bianca in d1 (chiara) e quella nera in d8 (scura).",
+    "explicacion": "Ricorda: «la donna sul suo colore». Il Bianco muove sempre per primo."
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Inizia il Bianco. Muovi il pedone del re di due case in avanti: da **e2** a **e4**.",
+    "explicacion": "Molto bene. Dalla sua casa iniziale un pedone può avanzare di una o due case. 1.e4 è una delle prime mosse più popolari perché occupa il centro e apre la strada a donna e alfiere.",
+    "solucion": [
+     "e2e4"
+    ],
+    "flechas": [
+     "e2e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torre",
+  "nivel": 1,
+  "titulo": "La torre",
+  "resumen": "Si muove in linea retta, per traverse e colonne",
+  "intro": "La **torre** si muove in linea retta di quante case vuole, lungo la sua traversa o colonna, purché non ci siano pezzi in mezzo. Cattura occupando la casa del pezzo avversario. Vale circa **5 pedoni**.",
+  "pasos": [
+   {
+    "fen": "3n3k/8/8/8/8/8/8/3R2K1 w - - 0 1",
+    "texto": "La torre bianca può salire lungo la colonna d. Cattura il cavallo nero.",
+    "explicacion": "La torre ha percorso tutta la colonna in un colpo. Le torri sono molto forti sulle colonne aperte (senza pedoni).",
+    "solucion": [
+     "d1d8"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/8/p7/4R1K1 w - - 0 1",
+    "texto": "Il pedone nero vuole promuovere in a1. Mettigli davanti la torre: portala lungo la prima traversa fino ad **a1**.",
+    "explicacion": "La torre blocca la casa di promozione e attacca anche il pedone, che non può più avanzare.",
+    "solucion": [
+     "e1a1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfil",
+  "nivel": 1,
+  "titulo": "L'alfiere",
+  "resumen": "Si muove in diagonale e non cambia mai colore",
+  "intro": "L'**alfiere** si muove in diagonale di quante case vuole. Ogni giocatore ha un alfiere camposcuro e uno campochiaro, che non cambiano mai colore. Vale circa **3 pedoni**.",
+  "pasos": [
+   {
+    "fen": "7k/8/7r/8/8/8/8/2B3K1 w - - 0 1",
+    "texto": "Cattura la torre nera con l'alfiere.",
+    "explicacion": "L'alfiere ha attraversato la scacchiera lungo la diagonale c1-h6. Hai vinto una torre (5) con un alfiere (3)!",
+    "solucion": [
+     "c1h6"
+    ]
+   },
+   {
+    "fen": "7k/8/8/8/8/2b5/8/6BK w - - 0 1",
+    "texto": "Entrambi gli alfieri viaggiano su case scure, quindi possono incontrarsi. Porta il tuo alfiere in **d4**, sulla grande diagonale, per attaccare l'alfiere nero.",
+    "explicacion": "Da d4 il tuo alfiere attacca quello in c3. Nota: un alfiere campochiaro non potrebbe mai attaccarlo, perché non usano le stesse case.",
+    "solucion": [
+     "g1d4"
+    ],
+    "flechas": [
+     "g1d4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dama",
+  "nivel": 1,
+  "titulo": "La donna",
+  "resumen": "Il pezzo più potente: torre e alfiere insieme",
+  "intro": "La **donna** unisce i movimenti di torre e alfiere: in linea retta e in diagonale, di quante case vuole. È il pezzo più prezioso dopo il re (circa **9 pedoni**). Proteggila: se la fai uscire troppo presto, l'avversario la attaccherà guadagnando tempo.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/2n5/8/8/2Q3K1 w - - 0 1",
+    "texto": "Cattura il cavallo con la donna.",
+    "explicacion": "La donna è salita lungo la colonna c come una torre.",
+    "solucion": [
+     "c1c4"
+    ]
+   },
+   {
+    "fen": "6k1/8/8/8/8/8/1r6/Q5K1 w - - 0 1",
+    "texto": "Ora cattura la torre: questa volta in diagonale… o no? Guarda bene: la torre è in b2, proprio sulla diagonale della donna.",
+    "explicacion": "La donna ha catturato in diagonale, come un alfiere.",
+    "solucion": [
+     "a1b2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caballo",
+  "nivel": 1,
+  "titulo": "Il cavallo",
+  "resumen": "Salta a forma di «L»",
+  "intro": "Il **cavallo** si muove a **L**: due case in una direzione e una perpendicolare. È l'unico pezzo che **salta** sopra gli altri. Vale circa **3 pedoni**. Un cavallo al centro controlla fino a 8 case; in un angolo, solo 2.",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/8/8/2p5/8/1N4K1 w - - 0 1",
+    "texto": "Cattura il pedone con il cavallo.",
+    "explicacion": "Da b1 a c3: due case in su e una a destra.",
+    "solucion": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Nella posizione iniziale il cavallo è l'unico pezzo (oltre ai pedoni) che può muoversi. Sviluppa il cavallo di re in **f3**.",
+    "explicacion": "I cavalli si sviluppano presto verso il centro: «cavallo sul bordo, cavallo sordo».",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rey",
+  "nivel": 1,
+  "titulo": "Il re",
+  "resumen": "Una casa in qualsiasi direzione",
+  "intro": "Il **re** si muove di una casa in qualsiasi direzione. Non può mai andare su una casa attaccata dall'avversario. Se il re è attaccato è sotto **scacco**, e bisogna uscire dallo scacco alla mossa successiva.",
+  "pasos": [
+   {
+    "fen": "7k/8/8/8/8/8/3q4/4K3 w - - 0 1",
+    "texto": "La donna nera dà scacco al tuo re. Ma è sola, senza difesa: catturala con il re!",
+    "explicacion": "Anche il re cattura. Può farlo solo se il pezzo non è difeso.",
+    "solucion": [
+     "e1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peon",
+  "nivel": 1,
+  "titulo": "Il pedone e la promozione",
+  "resumen": "Avanza dritto, cattura in diagonale e può promuovere",
+  "intro": "Il **pedone** avanza di una casa (o di due dalla casa iniziale), ma **cattura in diagonale**. Non torna mai indietro. Se arriva all'ultima traversa **promuove**: diventa donna, torre, alfiere o cavallo (quasi sempre donna).",
+  "pasos": [
+   {
+    "fen": "6k1/8/8/3p4/4P3/8/8/6K1 w - - 0 1",
+    "texto": "Cattura il pedone nero con il tuo pedone.",
+    "explicacion": "I pedoni catturano in diagonale in avanti.",
+    "solucion": [
+     "e4d5"
+    ]
+   },
+   {
+    "fen": "6k1/P7/8/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Il tuo pedone è a un passo dall'ultima traversa. Promuovilo a donna!",
+    "explicacion": "Una nuova donna! Promuovere è un modo comune per vincere i finali.",
+    "solucion": [
+     "a7a8q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jaque-mate",
+  "nivel": 1,
+  "titulo": "Scacco e scacco matto",
+  "resumen": "L'obiettivo del gioco",
+  "intro": "Dare **scacco** significa attaccare il re. L'avversario deve uscire dallo scacco: muovendo il re, interponendo un pezzo o catturando il pezzo che dà scacco. Se non può fare nessuna delle tre cose, è **scacco matto** e la partita finisce.",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/8/4Q1K1 w - - 0 1",
+    "texto": "Il re nero è chiuso dai suoi stessi pedoni. Dai scacco matto con la donna.",
+    "explicacion": "Qe8 è matto: il re non può fuggire perché i suoi pedoni lo chiudono, nessuno può interporsi e nessuno può catturare la donna.",
+    "mate": true,
+    "flechas": [
+     "e1e8"
+    ]
+   },
+   {
+    "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+    "texto": "Un altro matto in una mossa con la donna e l'aiuto del tuo re.",
+    "explicacion": "Qg8 è matto: il re bianco toglie le case a7 e b7 e la donna dà scacco lungo l'ottava traversa.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "enroque",
+  "nivel": 1,
+  "titulo": "L'arrocco",
+  "resumen": "Mettere il re al sicuro e collegare le torri",
+  "intro": "L'**arrocco** è una mossa speciale: il re si sposta di due case verso una torre e la torre salta dall'altra parte del re. Si esegue toccando prima il re. È possibile solo se né il re né quella torre si sono mossi, non ci sono pezzi in mezzo, il re non è sotto scacco e non attraversa case attaccate.",
+  "pasos": [
+   {
+    "fen": "r3k2r/pppq1ppp/2npbn2/2b1p3/2B1P3/2NPBN2/PPPQ1PPP/R3K2R w KQkq - 0 1",
+    "texto": "Arrocca corto: muovi il re da e1 a g1.",
+    "explicacion": "L'arrocco corto (O-O) mette il re al riparo dietro i pedoni e porta la torre verso il centro.",
+    "solucion": [
+     "e1g1"
+    ],
+    "alternativas": [
+     "e1c1"
+    ],
+    "flechas": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "al-paso",
+  "nivel": 1,
+  "titulo": "La presa en passant",
+  "resumen": "Una regola speciale dei pedoni",
+  "intro": "Se un pedone avanza di **due case** e si ferma proprio accanto a un pedone avversario, quest'ultimo può catturarlo **come se fosse avanzato di una sola casa**. Si può fare solo alla mossa immediatamente successiva.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "texto": "Il Nero ha appena giocato d7-d5. Cattura en passant con il tuo pedone e5.",
+    "explicacion": "Il tuo pedone finisce in d6 e il pedone nero in d5 scompare.",
+    "solucion": [
+     "e5d6"
+    ],
+    "flechas": [
+     "e5d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tablas",
+  "nivel": 1,
+  "titulo": "Patta e stallo",
+  "resumen": "Quando la partita finisce in parità",
+  "intro": "Una partita è **patta** se: un giocatore non ha mosse legali ma non è sotto scacco (**stallo**), la stessa posizione si ripete tre volte, passano 50 mosse senza catture né mosse di pedone, non resta materiale per dare matto o entrambi i giocatori si accordano.",
+  "pasos": [
+   {
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+    "texto": "Muove il Nero… ma non ha mosse legali e il suo re non è sotto scacco. È **stallo**: patta, anche se il Bianco ha una donna in più.",
+    "explicacion": "Attento a non dare stallo quando stai vincendo!"
+   },
+   {
+    "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+    "texto": "Con la donna devi dare matto, ma attento: c'è una mossa che dà stallo. Trova il **matto**.",
+    "explicacion": "Qe8, Qf8 o Qg7 sono matto, tra le altre. Se avessi giocato Qf7, il re nero non avrebbe mosse: stallo e patta.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "valor",
+  "nivel": 2,
+  "titulo": "Il valore dei pezzi",
+  "resumen": "Quanto vale ogni pezzo e come cambiare bene",
+  "intro": "Per decidere se un cambio ti conviene, conta: **pedone 1**, **cavallo 3**, **alfiere 3**, **torre 5**, **donna 9**. Il re non ha prezzo: se lo perdi, perdi la partita. Cambiare un pezzo con uno di valore maggiore significa **guadagnare materiale**.",
+  "pasos": [
+   {
+    "fen": "6k1/8/3q4/p7/2N5/8/8/6K1 w - - 0 1",
+    "texto": "Il tuo cavallo può catturare due cose. Scegli la cattura che guadagna di più.",
+    "explicacion": "Catturare la donna (9) è molto meglio del pedone (1).",
+    "solucion": [
+     "c4d6"
+    ]
+   },
+   {
+    "fen": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 1",
+    "texto": "L'alfiere nero è in g4 e il tuo pedone f3 lo attacca. Guadagna un pezzo!",
+    "explicacion": "Un pedone (1) cattura un alfiere (3). Guarda sempre quali pezzi avversari sono attaccati e indifesi.",
+    "solucion": [
+     "f3g4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mate-dama",
+  "nivel": 2,
+  "titulo": "Matto con donna e re",
+  "resumen": "Il primo matto elementare da padroneggiare",
+  "intro": "Con **donna e re** contro re si vince solo dando matto. Il metodo: con la donna chiudi il re avversario in una zona sempre più piccola (a un salto di cavallo da lui), senza scacchi inutili. Quando è sul bordo, avvicina il tuo re e dai matto. E attento allo stallo!",
+  "pasos": [
+   {
+    "fen": "5k2/8/5K2/8/8/8/8/7Q w - - 0 1",
+    "texto": "Il re nero è sul bordo e il tuo re gli toglie le case davanti. Dai matto.",
+    "explicacion": "La donna controlla tutta l'ottava traversa e il re bianco copre e7, f7 e g7.",
+    "mate": true
+   },
+   {
+    "fen": "8/8/8/8/8/1K6/6Q1/k7 w - - 0 1",
+    "texto": "Ora il re nero è nell'angolo. Matto in una.",
+    "explicacion": "Ci sono vari matti: Qa2, Qb2 (difese dal tuo re) o Qg1. Attento a Qc2!: il re nero non avrebbe mosse e sarebbe stallo.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "mate-torre",
+  "nivel": 2,
+  "titulo": "Matto con torre e re",
+  "resumen": "La torre ha bisogno dell'aiuto del suo re",
+  "intro": "Anche con **torre e re** si può dare matto, ma bisogna portare il re avversario sul bordo. Il proprio re si mette di fronte a quello avversario (in **opposizione**) e la torre dà scacco lungo la traversa del bordo.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/8/8/8/8/7R w - - 0 1",
+    "texto": "I re sono uno di fronte all'altro. Dai matto con la torre.",
+    "explicacion": "Rh8: la torre copre l'ottava traversa e il tuo re le case di fuga.",
+    "mate": true
+   },
+   {
+    "fen": "2k5/8/2K5/8/8/8/8/R7 w - - 0 1",
+    "texto": "Di nuovo i re uno di fronte all'altro. Matto in una.",
+    "explicacion": "Ra8 è matto.",
+    "mate": true
+   },
+   {
+    "fen": "6k1/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "texto": "Con due torri è ancora più facile: una taglia la strada e l'altra dà matto. Trovalo.",
+    "explicacion": "È il «matto della scala»: una torre in settima traversa e l'altra dà matto in ottava.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "apertura-principios",
+  "nivel": 2,
+  "titulo": "Principi d'apertura",
+  "resumen": "Centro, sviluppo e arrocco",
+  "intro": "Nelle prime mosse segui tre idee:\n\n1. **Controlla il centro** (e4, d4, e5, d5) con pedoni e pezzi.\n2. **Sviluppa** cavalli e alfieri verso il centro prima di muovere due volte lo stesso pezzo.\n3. **Arrocca** presto per proteggere il re e collegare le torri.\n\nEvita di far uscire la donna troppo presto e non muovere molti pedoni senza bisogno.",
+  "pasos": [
+   {
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "texto": "Gioca una buona prima mossa che occupi il centro con un pedone.",
+    "explicacion": "Bene! Occupare il centro dà spazio ai tuoi pezzi.",
+    "solucion": [
+     "e2e4"
+    ],
+    "alternativas": [
+     "d2d4",
+     "c2c4",
+     "g1f3"
+    ]
+   },
+   {
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "texto": "Dopo 1.e4 e5, sviluppa un cavallo verso il centro (attaccando qualcosa, se puoi).",
+    "explicacion": "Nf3 sviluppa e attacca anche il pedone e5.",
+    "solucion": [
+     "g1f3"
+    ],
+    "alternativas": [
+     "b1c3"
+    ]
+   },
+   {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "texto": "Hai già sviluppato cavallo e alfiere del lato di re. Metti il re al sicuro.",
+    "explicacion": "Arroccare presto è una delle migliori abitudini che puoi avere.",
+    "solucion": [
+     "e1g1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastor",
+  "nivel": 2,
+  "titulo": "Il matto del barbiere",
+  "resumen": "La trappola più famosa (e come evitarla)",
+  "intro": "Il **matto del barbiere** attacca la casa **f7** (o f2), la più debole all'inizio perché la difende solo il re. Donna e alfiere si uniscono contro di essa. È facile da evitare se sai che esiste.",
+  "pasos": [
+   {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "texto": "Il Nero si è distratto con 3…Nf6. Dai matto in una mossa.",
+    "explicacion": "Qxf7 è matto: l'alfiere c4 difende la donna e il re non ha scampo.",
+    "mate": true
+   },
+   {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+    "texto": "Ora giochi con il Nero. Donna e alfiere minacciano matto in f7. Difenditi.",
+    "explicacion": "g6 chiude la diagonale e attacca la donna; anche Qe7 o Qf6 difendono f7.",
+    "solucion": [
+     "g7g6"
+    ],
+    "alternativas": [
+     "d8e7",
+     "d8f6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horquilla",
+  "nivel": 3,
+  "titulo": "L'attacco doppio (forchetta)",
+  "resumen": "Attaccare due pezzi insieme",
+  "intro": "Un **attacco doppio** minaccia due pezzi insieme: l'avversario può salvarne solo uno. Il cavallo è il re delle forchette, ma qualsiasi pezzo (persino un pedone) può farle. Le migliori danno **scacco**, perché obbligano il re a muoversi.",
+  "pasos": [
+   {
+    "fen": "r3k3/8/8/1N6/8/8/8/4K3 w - - 0 1",
+    "texto": "Trova la forchetta di cavallo che attacca re e torre insieme.",
+    "explicacion": "Nc7+ attacca re e torre. Il re deve muoversi e il cavallo cattura la torre.",
+    "solucion": [
+     "b5c7",
+     "e8d7",
+     "c7a8"
+    ]
+   },
+   {
+    "fen": "4k3/8/8/8/7r/8/8/3QK3 w - - 0 1",
+    "texto": "Ora con la donna: trova uno scacco che attacchi anche la torre nera.",
+    "explicacion": "Qa4+ dà scacco in diagonale e attacca la torre lungo la quarta traversa. Il re si sposta e la donna cattura la torre.",
+    "solucion": [
+     "d1a4",
+     "e8e7",
+     "a4h4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clavada",
+  "nivel": 3,
+  "titulo": "L'inchiodatura",
+  "resumen": "Un pezzo che non può muoversi",
+  "intro": "Un pezzo è **inchiodato** quando non può muoversi perché scoprirebbe un pezzo più prezioso dietro di lui. Se dietro c'è il re, l'inchiodatura è **assoluta**: muoverlo sarebbe illegale.",
+  "pasos": [
+   {
+    "fen": "4k3/8/2n5/8/8/8/8/4KB2 w - - 0 1",
+    "texto": "Inchioda il cavallo nero al suo re.",
+    "explicacion": "Bb5: il cavallo c6 non può muoversi perché lascerebbe il re sotto scacco.",
+    "solucion": [
+     "f1b5"
+    ],
+    "flechas": [
+     "f1b5"
+    ]
+   },
+   {
+    "fen": "3qk3/8/8/8/8/8/3n4/3RK3 w - - 0 1",
+    "texto": "Il cavallo d2 è inchiodato… alla sua stessa donna! Approfittane e guadagna materiale.",
+    "explicacion": "La torre cattura il cavallo: Rxd2.",
+    "solucion": [
+     "d1d2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enfilada",
+  "nivel": 3,
+  "titulo": "L'infilata",
+  "resumen": "L'inchiodatura al contrario",
+  "intro": "Nell'**infilata** si attacca prima il pezzo più prezioso; quando si sposta, resta scoperto quello che stava dietro.",
+  "pasos": [
+   {
+    "fen": "8/6r1/8/4k3/8/8/8/2B1K3 w - - 0 1",
+    "texto": "Dai scacco con l'alfiere in modo che, quando il re si sposta, tu possa catturare la torre.",
+    "explicacion": "Bb2+: il re lascia la diagonale e l'alfiere cattura la torre in g7.",
+    "solucion": [
+     "c1b2",
+     "e5e6",
+     "b2g7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pasillo",
+  "nivel": 3,
+  "titulo": "Il matto del corridoio",
+  "resumen": "Quando i pedoni chiudono il proprio re",
+  "intro": "Se il re è arroccato e i suoi pedoni sono ancora al loro posto senza una «finestra» (una casa di fuga), una torre o una donna sull'ultima traversa può dare **matto del corridoio**. Per questo a volte conviene muovere in tempo un pedone dell'arrocco (h3 o h6).",
+  "pasos": [
+   {
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "texto": "Dai matto del corridoio.",
+    "explicacion": "Rd8 è matto: il re non ha nessuna casa libera.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "descubierta",
+  "nivel": 3,
+  "titulo": "L'attacco di scoperta",
+  "resumen": "Muovere un pezzo perché ne attacchi un altro",
+  "intro": "In un **attacco di scoperta** un pezzo si sposta e lascia attaccare un altro che stava dietro. Se anche il pezzo che si sposta attacca qualcosa, l'avversario non può difendersi da entrambe le minacce. Se il pezzo dietro dà scacco, si chiama **scacco di scoperta**.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/2q5/4N3/8/8/K3R3 w - - 0 1",
+    "texto": "Il cavallo chiude la colonna della tua torre. Muovilo con scacco di scoperta… catturando qualcosa!",
+    "explicacion": "Nxc5+: la torre dà scacco e il cavallo ha catturato la donna.",
+    "solucion": [
+     "e4c5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coz",
+  "nivel": 3,
+  "titulo": "Il matto affogato",
+  "resumen": "Il cavallo dà matto a un re soffocato dai suoi pezzi",
+  "intro": "Il **matto affogato** lo dà un cavallo quando il re avversario è circondato dai propri pezzi e non può muoversi.",
+  "pasos": [
+   {
+    "fen": "6rk/6pp/7N/8/8/8/8/6K1 w - - 0 1",
+    "texto": "Dai matto con il cavallo.",
+    "explicacion": "Nf7 è matto: il re è circondato dalla sua torre e dai suoi pedoni.",
+    "mate": true
+   }
+  ]
+ },
+ {
+  "id": "pasados",
+  "nivel": 4,
+  "titulo": "Pedoni passati",
+  "resumen": "Un pedone senza avversari davanti vale oro",
+  "intro": "Un **pedone passato** non ha pedoni avversari davanti né sulle colonne vicine: solo i pezzi possono fermarlo. Nei finali spesso decide la partita. Regola: «i pedoni passati devono avanzare».",
+  "pasos": [
+   {
+    "fen": "8/ppp5/8/PPP5/8/8/8/k6K w - - 0 1",
+    "texto": "È una posizione classica: con tre pedoni contro tre puoi **creare un pedone passato** con una rottura. Comincia.",
+    "explicacion": "b6! Se axb6, c6! e dopo bxc6, a6 promuove. Se cxb6, a6! e dopo bxa6, c6 promuove.",
+    "solucion": [
+     "b5b6",
+     "a7b6",
+     "c5c6",
+     "b7c6",
+     "a5a6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columnas",
+  "nivel": 4,
+  "titulo": "Torri sulle colonne aperte",
+  "resumen": "Dove mettere le torri",
+  "intro": "Una **colonna aperta** non ha pedoni. Lì le torri sono più forti perché possono entrare nel campo avversario, soprattutto in **settima traversa**. Metti le torri sulle colonne aperte prima del tuo avversario.",
+  "pasos": [
+   {
+    "fen": "r4rk1/ppp2ppp/2n5/8/8/2N5/PPP2PPP/R4RK1 w - - 0 1",
+    "texto": "Le colonne d ed e sono aperte. Porta una torre su una di esse.",
+    "explicacion": "Le torri sulle colonne aperte controllano più case e minacciano di entrare in settima.",
+    "solucion": [
+     "f1d1"
+    ],
+    "alternativas": [
+     "a1d1",
+     "f1e1",
+     "a1e1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alfiles",
+  "nivel": 4,
+  "titulo": "Alfiere buono e alfiere cattivo",
+  "resumen": "I pedoni decidono la qualità dei tuoi alfieri",
+  "intro": "Un alfiere è **cattivo** quando molti tuoi pedoni sono su case del suo colore: gli chiudono le diagonali. È **buono** quando le sue diagonali sono libere. Idea pratica: metti i pedoni su case del colore opposto a quello del tuo alfiere.",
+  "pasos": [
+   {
+    "fen": "8/2k5/1p1b4/pPp1p3/P1P1P3/2KB4/8/8 w - - 0 1",
+    "texto": "L'alfiere bianco in d3 viaggia su case chiare, e anche i pedoni bianchi in a4, b5, c4 ed e4 sono su case chiare: gli chiudono le diagonali. È un **alfiere cattivo**. All'alfiere nero in d6 succede lo stesso con i suoi pedoni su case scure (a5, b6, c5 ed e5).",
+    "explicacion": "Quando fai un piano, pensa a quale alfiere ti resterà dopo i cambi."
+   }
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "nivel": 5,
+  "titulo": "La regola del quadrato",
+  "resumen": "Il re arriva in tempo a fermare il pedone?",
+  "intro": "Per sapere se un re raggiunge un pedone passato, immagina un **quadrato** dal pedone alla casa di promozione. Se il re è dentro il quadrato (o può entrarci con la sua mossa), raggiunge il pedone.",
+  "pasos": [
+   {
+    "fen": "8/8/8/8/P4k2/8/8/7K b - - 0 1",
+    "texto": "Muove il Nero. Sposta il re per entrare nel quadrato del pedone e raggiungerlo.",
+    "explicacion": "Il quadrato del pedone a4 va da a4 a e8. Ke5 o Ke4 ci entrano e il re arriverà in tempo.",
+    "solucion": [
+     "f4e5"
+    ],
+    "alternativas": [
+     "f4e4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oposicion",
+  "nivel": 5,
+  "titulo": "L'opposizione",
+  "resumen": "La chiave dei finali di pedoni",
+  "intro": "Due re sono in **opposizione** quando stanno sulla stessa colonna (o traversa) con una casa in mezzo. Chi **non** deve muovere «ha l'opposizione»: l'altro re deve cedere il passo. Nei finali di re e pedone contro re, avere l'opposizione decide spesso tra vincere e pattare.",
+  "pasos": [
+   {
+    "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+    "texto": "Il re bianco è in sesta traversa, davanti al suo pedone: questa posizione vince sempre. Sposta il re di lato perché il pedone possa avanzare.",
+    "explicacion": "Kd6 o Kf6: il re apre la strada al pedone e lo scorta fino alla promozione.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6"
+    ]
+   },
+   {
+    "fen": "8/8/4k3/8/4P3/4K3/8/8 b - - 0 1",
+    "texto": "I re sono in opposizione a distanza (sulla stessa colonna, con un numero dispari di case in mezzo) e muove il Nero: dovrà cedere terreno. Fai una mossa di re qualsiasi.",
+    "explicacion": "Chi non deve muovere ha l'opposizione. Ora il re bianco potrà avanzare davanti al suo pedone.",
+    "solucion": [
+     "e6d6"
+    ],
+    "alternativas": [
+     "e6f6",
+     "e6e7",
+     "e6d7",
+     "e6f7",
+     "e6e5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "philidor",
+  "nivel": 5,
+  "titulo": "La difesa Philidor",
+  "resumen": "Come pattare con torre contro torre e pedone",
+  "intro": "Nei finali di **torre e pedone contro torre**, chi difende può pattare con la posizione di Philidor: il re davanti al pedone e la torre sulla **terza traversa** (la sesta per il Nero), impedendo al re avversario di avanzare. Quando il pedone avanza su quella traversa, la torre va dietro e dà scacchi da lontano.",
+  "pasos": [
+   {
+    "fen": "4k3/8/8/4PK2/8/8/r7/7R b - - 0 1",
+    "texto": "Muove il Nero. Metti la torre in sesta traversa per impedire al re bianco di avanzare.",
+    "explicacion": "Ra6: se il pedone avanza in e6, la torre andrà in prima traversa e darà scacchi da dietro.",
+    "solucion": [
+     "a2a6"
+    ]
+   }
+  ]
+ }
+]
